@@ -87,6 +87,14 @@ const staticRoutes = [
     changefreq: 'monthly',
   },
   {
+    path: '/blogs',
+    title: 'Technical Blogs & Hydraulic Guides | Ambica',
+    description: 'Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, ISO 4406 filtration, and wood panel plant maintenance guides.',
+    image: `${domain}/images/og-image.jpg`,
+    priority: '0.9',
+    changefreq: 'weekly',
+  },
+  {
     path: '/contact',
     title: 'Contact Us | Ambica Engineers & Lubricants',
     description: 'Get in touch with Ambica Engineers & Lubricants Ltd. Request quotation, technical assistance, or branch office directions.',
@@ -217,7 +225,37 @@ productBlocks.slice(1).forEach((block) => {
   }
 });
 
-const allRoutes = [...staticRoutes, ...brandRoutes, ...productRoutes];
+// 4. Technical Blog Articles
+const blogsDataFile = path.join(__dirname, '../src/infrastructure/data/blogs.data.ts');
+const blogsContent = fs.readFileSync(blogsDataFile, 'utf8');
+
+const blogBlocks = blogsContent.split(/id:\s*['"]blog-/);
+const blogRoutes = [];
+
+blogBlocks.slice(1).forEach((block) => {
+  const slugMatch = block.match(/slug:\s*['"]([^'"]+)['"]/);
+  const titleMatch = block.match(/metaTitle:\s*['"]([^'"]+)['"]/);
+  const descMatch = block.match(/metaDescription:\s*['"]([^'"]+)['"]/);
+  const imgMatch = block.match(/featuredImage:\s*['"]([^'"]+)['"]/);
+
+  if (slugMatch) {
+    const slug = slugMatch[1];
+    const title = titleMatch ? titleMatch[1] : 'Technical Guide | Ambica Engineers';
+    const desc = descMatch ? descMatch[1] : '';
+    const rawImg = imgMatch ? (imgMatch[1].startsWith('http') ? imgMatch[1] : `${domain}${imgMatch[1]}`) : `${domain}/images/og-image.jpg`;
+
+    blogRoutes.push({
+      path: `/blogs/${slug}`,
+      title: sanitizeTitle(title),
+      description: sanitizeDescription(desc),
+      image: rawImg,
+      priority: '0.8',
+      changefreq: 'weekly',
+    });
+  }
+});
+
+const allRoutes = [...staticRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
 
 function getCanonicalRoutes() {
   return allRoutes.filter((r) => !r.is404);
@@ -230,6 +268,7 @@ module.exports = {
   staticRoutes,
   brandRoutes,
   productRoutes,
+  blogRoutes,
   sanitizeTitle,
   sanitizeDescription,
   escapeHtml,

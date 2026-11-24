@@ -15,6 +15,8 @@ import { BrandPage } from './presentation/pages/BrandPage';
 import { BrandsPage } from './presentation/pages/BrandsPage';
 import { WoodPanelSolutionsPage } from './presentation/pages/WoodPanelSolutionsPage';
 import { EventsPage } from './presentation/pages/EventsPage';
+import { BlogListPage } from './presentation/pages/BlogListPage';
+import { BlogPostPage } from './presentation/pages/BlogPostPage';
 import { ContactPage } from './presentation/pages/ContactPage';
 import { PrivacyPolicyPage } from './presentation/pages/PrivacyPolicyPage';
 import { NotFoundPage } from './presentation/pages/NotFoundPage';
@@ -34,6 +36,8 @@ export const AppRoutes: React.FC = () => {
       <Route path="/solutions/wood-panel" element={<WoodPanelSolutionsPage />} />
       <Route path="/wood-panel-solutions" element={<Navigate to="/solutions/wood-panel" replace />} />
       <Route path="/events" element={<EventsPage />} />
+      <Route path="/blogs" element={<BlogListPage />} />
+      <Route path="/blogs/:slug" element={<BlogPostPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
       <Route path="/404" element={<NotFoundPage />} />

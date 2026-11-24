@@ -211,6 +211,18 @@ export const Navbar: React.FC = () => {
               )}
             </div>
 
+            {/* Technical Blogs & Guides */}
+            <Link
+              to="/blogs"
+              className={`px-3.5 py-2 text-[15px] xl:text-[16px] font-semibold rounded-xl transition-all duration-150 tracking-normal ${
+                isActive('/blogs') 
+                  ? 'text-[#EF7D01] bg-[#EF7D01]/10 font-bold shadow-xs' 
+                  : 'text-slate-200 hover:text-white hover:bg-white/10'
+              }`}
+            >
+              Blogs
+            </Link>
+
             {/* About Dropdown (About + Events) */}
             <div 
               className="relative group"
@@ -356,6 +368,14 @@ export const Navbar: React.FC = () => {
             className="block py-2.5 text-[17px] font-semibold text-slate-100 hover:text-[#EF7D01] transition-colors border-b border-slate-800/80"
           >
             Authorized Brands
+          </Link>
+
+          <Link
+            to="/blogs"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2.5 text-[17px] font-semibold text-slate-100 hover:text-[#EF7D01] transition-colors border-b border-slate-800/80"
+          >
+            Technical Blogs &amp; Guides
           </Link>
 
           <Link

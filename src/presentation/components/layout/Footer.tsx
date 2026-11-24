@@ -201,6 +201,9 @@ export const Footer: React.FC = () => {
             © {new Date().getFullYear()} <span className="whitespace-nowrap font-medium text-slate-300">Ambica Engineers &amp; Lubricants Ltd</span>. All rights reserved. Legacy Since 1982.
           </div>
           <div className="flex items-center gap-6">
+            <Link to="/blogs" className="hover:text-[#EF7D01] transition-colors">
+              Technical Blogs
+            </Link>
             <Link to="/privacy-policy" className="hover:text-[#EF7D01] transition-colors">
               Privacy Policy
             </Link>

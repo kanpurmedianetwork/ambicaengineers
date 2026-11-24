@@ -98,57 +98,48 @@ for (const route of allRoutes) {
     descLen: desc.length,
     h1Count: h1Matches.length,
     bodyLen: textContent.length,
+    exists: true,
     titlePass,
     descPass,
     canonPass,
     h1Pass,
     bodyTextPass,
-    noKeywords: !hasKeywords,
     charsetFirst,
     noMojibake: !hasMojibake,
-    rootClean: !hasMetaInRoot,
+    noKeywords: !hasKeywords,
+    noMetaInRoot: !hasMetaInRoot,
     noSvgOg,
     overall: passed ? 'PASS' : 'FAIL',
   });
 }
 
-// Format console output table
-console.log(
-  'Route'.padEnd(48) +
-  'Title'.padEnd(8) +
-  'Desc'.padEnd(8) +
-  'Canon'.padEnd(8) +
-  'H1'.padEnd(6) +
-  'Charset'.padEnd(9) +
-  'Root'.padEnd(8) +
-  'Status'
-);
-console.log(''.padEnd(100, '-'));
+// Print results in a table
+console.log('Route                                           Title   Desc    Canon   H1    Charset  Root    Status');
+console.log('----------------------------------------------------------------------------------------------------');
+let allPassed = true;
+results.forEach((r) => {
+  const pCol = r.path.padEnd(47, ' ');
+  const tCol = r.exists ? `${r.titleLen}c ${r.titlePass ? '✓' : '✗'}`.padEnd(8, ' ') : 'N/A     ';
+  const dCol = r.exists ? `${r.descLen}c ${r.descPass ? '✓' : '✗'}`.padEnd(8, ' ') : 'N/A     ';
+  const cCol = r.exists ? (r.canonPass ? '✓       ' : '✗       ') : 'N/A     ';
+  const hCol = r.exists ? `${r.h1Count} ${r.h1Pass ? '✓' : '✗'}`.padEnd(6, ' ') : 'N/A   ';
+  const csCol = r.exists ? (r.charsetFirst ? '✓        ' : '✗        ') : 'N/A      ';
+  const rCol = r.exists ? (r.noMetaInRoot ? 'Clean   ' : 'DIRTY   ') : 'N/A     ';
+  const stat = r.overall === 'PASS' ? '✓ PASS' : '✗ FAIL';
+  if (r.overall !== 'PASS') allPassed = false;
+  console.log(`${pCol} ${tCol}${dCol}${cCol}${hCol}${csCol}${rCol}${stat}`);
+});
 
-let failCount = 0;
-for (const r of results) {
-  if (r.overall !== 'PASS') failCount++;
-  console.log(
-    r.path.padEnd(48) +
-    `${r.titleLen}c ${r.titlePass ? '✓' : '✗'}`.padEnd(8) +
-    `${r.descLen}c ${r.descPass ? '✓' : '✗'}`.padEnd(8) +
-    `${r.canonPass ? '✓' : '✗'}`.padEnd(8) +
-    `${r.h1Count} ${r.h1Pass ? '✓' : '✗'}`.padEnd(6) +
-    `${r.charsetFirst ? '✓' : '✗'}`.padEnd(9) +
-    `${r.rootClean ? 'Clean' : '✗'}`.padEnd(8) +
-    `${r.overall === 'PASS' ? '✓ PASS' : '✗ FAIL'}`
-  );
-}
+console.log('----------------------------------------------------------------------------------------------------');
+console.log(`Summary: ${results.filter((r) => r.overall === 'PASS').length}/${results.length} routes passed all SEO & crawlability audits.\n`);
 
-console.log(''.padEnd(100, '-'));
-console.log(`Summary: ${results.length - failCount}/${results.length} routes passed all SEO & crawlability audits.`);
-
-if (failCount > 0) {
-  console.error(`Verification FAILED for ${failCount} route(s).`);
+if (!allPassed) {
+  console.error('Audit failed for some routes. See details above.');
   process.exit(1);
 }
 
-console.log('\n========================================================================');
+// Deep checks on specific critical routes
+console.log('========================================================================');
 console.log('       DEEP BODY GREP VERIFICATION (PRODUCT SPECS & IMAGES)             ');
 console.log('========================================================================\n');
 
@@ -158,7 +149,6 @@ const deepGrepChecks = [
     file: 'dist/products/huade-ycy-axial-piston-pump/index.html',
     terms: ['Huade', 'YCY', 'Axial Piston', '315 bar', '400 bar', 'cc/rev'],
   },
-
   {
     path: '/products/bosch-rexroth-a10vso-axial-piston-pump',
     file: 'dist/products/bosch-rexroth-a10vso-axial-piston-pump/index.html',
@@ -204,6 +194,16 @@ const deepGrepChecks = [
     file: 'dist/products/proportional-servo-directional-valve/index.html',
     terms: ['proportional-valve.png', 'OBE Proportional Series'],
     forbidden: ['polyhydron-de06-directional.webp'],
+  },
+  {
+    path: '/blogs',
+    file: 'dist/blogs/index.html',
+    terms: ['TECHNICAL GUIDES &amp; BLOGS', 'Hydraulics &amp; Pumps', 'Hot Press Technology', 'Mohit Chhajer'],
+  },
+  {
+    path: '/blogs/hydraulic-axial-piston-pump-selection-guide',
+    file: 'dist/blogs/hydraulic-axial-piston-pump-selection-guide/index.html',
+    terms: ['Swashplate Operating Mechanics', 'Bosch Rexroth A10VSO', 'Huade HD-A10VSO', 'Engineering FAQ'],
   },
 ];
 
