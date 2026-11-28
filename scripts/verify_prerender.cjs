@@ -232,3 +232,12 @@ deepGrepChecks.forEach((check) => {
 });
 
 console.log('\n✓ All deep body grep verifications passed with 100% precision.');
+
+// Ensure removed blog is not present in dist
+const removedBlogPath = path.join(__dirname, '../dist/blogs/hydraulic-oil-contamination-iso-4406-filtration-guide');
+if (fs.existsSync(removedBlogPath)) {
+  console.error('Removed blog path still exists in dist!');
+  process.exit(1);
+} else {
+  console.log('✓ Verified removed blog is completely purged from dist.\n');
+}

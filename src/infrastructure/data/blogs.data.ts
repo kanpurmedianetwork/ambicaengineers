@@ -282,79 +282,6 @@ export const blogsData: BlogPost[] = [
   },
   {
     id: 'blog-4',
-    slug: 'hydraulic-oil-contamination-iso-4406-filtration-guide',
-    title: 'Hydraulic Oil Contamination: Deciphering ISO 4406 & Offline Filtration Protocols',
-    metaTitle: 'Hydraulic Oil ISO 4406 Filtration Guide | Ambica',
-    metaDescription: 'Guide to ISO 4406 cleanliness codes, hydraulic oil particle contamination limits, and kidney-loop mobile filtration practices to safeguard servo valves.',
-    category: 'Filtration & Reliability',
-    readTime: '6 min read',
-    publishedAt: '2026-11-02',
-    updatedAt: '2026-11-22',
-    author: {
-      name: 'Ambica Technical Engineering Desk',
-      role: 'Tribology & Lubrication Specialists'
-    },
-    featuredImage: '/images/products/brenntag-oil.webp',
-    imageAlt: 'High-Grade Industrial Anti-Wear Hydraulic Oil and Mobile Filtration Unit',
-    summary: 'A practical tribology guide on understanding ISO 4406 solid contaminant solid counts, varnish degradation mechanisms in high-pressure hydraulic circuits, and how offline kidney-loop filtration extends servo valve and pump lifespans.',
-    keywords: [
-      'ISO 4406 cleanliness code',
-      'hydraulic oil filtration unit',
-      'mobile oil filtration cart',
-      'hydraulic varnish removal',
-      'VG 46 VG 68 oil contamination',
-      'proportional valve spool sticking'
-    ],
-    relatedProductSlugs: [
-      'mobile-hydraulic-oil-filtration-unit',
-      'brenntag-industrial-hydraulic-oil-vg46-68',
-      'proportional-servo-directional-valve'
-    ],
-    sections: [
-      {
-        id: 'understanding-iso-4406',
-        title: '1. Decoding the ISO 4406 Cleanliness Code (e.g. 19/17/14)',
-        content: [
-          'In modern electro-hydraulic circuits operating proportional and servo valves with spool clearances under 3 to 5 microns, particulate contamination is the invisible killer. Human vision cannot detect particles smaller than 40 microns, yet particles in the 2 to 10 micron range cause the vast majority of abrasive silt wear.',
-          'The ISO 4406:1999 standard quantifies solid contamination levels per 100 mL of fluid across three critical particle size thresholds: >4 µm, >6 µm, and >14 µm. For example, a code of 18/16/13 signifies:'
-        ],
-        table: {
-          caption: 'ISO 4406 Particle Scale Thresholds for Industrial Hydraulics',
-          headers: ['Scale Number', 'Particles per mL (Min)', 'Particles per mL (Max)', 'System Target Cleanliness'],
-          rows: [
-            ['Scale 19', '2,500', '5,000', 'Tolerable only for coarse gear/vane circuits'],
-            ['Scale 16', '320', '640', 'Standard target for axial piston pumps (>6 µm)'],
-            ['Scale 13', '40', '80', 'Critical target for proportional & servo valves (>14 µm)']
-          ]
-        }
-      },
-      {
-        id: 'kidney-loop-filtration',
-        title: '2. Offline Kidney-Loop Mobile Filtration vs In-Line Filters',
-        content: [
-          'While in-line pressure and return filters capture large debris generated during pump wear, they operate under fluctuating flow rates and pressure surges during valve switching, which can cause captured silt to wash off filter media.',
-          'An offline mobile filtration cart operates independently of machine cycling with a dedicated motor-pump unit, gently filtering fluid through multi-stage 3-micron beta-200 micro-fiber elements and water-absorbing cartridges.'
-        ],
-        callout: {
-          type: 'tip',
-          title: 'ROI on Clean Fluid',
-          text: 'Maintaining fluid cleanliness just one ISO code cleaner (e.g. from 19/17/14 to 18/16/13) doubles hydraulic component operating life and virtually eliminates erratic proportional valve sticking.'
-        }
-      }
-    ],
-    faqs: [
-      {
-        question: 'How often should hydraulic oil in heavy industrial presses be purified?',
-        answer: 'In continuous production lines, offline filtration should be connected to power units quarterly for a 48-hour continuous kidney-loop cycle, accompanied by laboratory particle count analysis every 6 months.'
-      },
-      {
-        question: 'Does new hydraulic oil from sealed barrels meet ISO cleanliness standards for proportional valves?',
-        answer: 'No. Brand-new barrel oil typically measures around ISO 21/19/16, which is far too dirty for modern axial piston pumps or servo valves. New oil must always be pre-filtered into the machine reservoir through a 5-micron or 3-micron filtration cart.'
-      }
-    ]
-  },
-  {
-    id: 'blog-5',
     slug: 'proportional-valves-vs-servo-valves-industrial-guide',
     title: 'Proportional vs Servo Valves: Dynamic Response, Spool Overlap & Sizing',
     metaTitle: 'Proportional vs Servo Valves Guide | Ambica',
@@ -424,7 +351,7 @@ export const blogsData: BlogPost[] = [
     ]
   },
   {
-    id: 'blog-6',
+    id: 'blog-5',
     slug: 'wood-panel-mdf-press-line-maintenance-checklist',
     title: 'Wood Panel & MDF Press Lines: Comprehensive Preventive Maintenance Checklist',
     metaTitle: 'MDF Press Line Maintenance Checklist | Ambica',

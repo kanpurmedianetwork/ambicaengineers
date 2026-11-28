@@ -38,7 +38,7 @@ export const BlogListPage: React.FC = () => {
     <div className="space-y-12 pb-20 bg-[#F8FAFC]">
       <SEOHead
         title="Technical Blogs & Hydraulic Guides | Ambica Engineers"
-        description="Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, ISO 4406 filtration, and wood panel plant maintenance guides."
+        description="Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, proportional valves, and wood panel plant maintenance guides."
         canonicalPath="/blogs"
         image="/images/og-image.jpg"
       />

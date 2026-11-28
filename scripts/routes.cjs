@@ -89,7 +89,7 @@ const staticRoutes = [
   {
     path: '/blogs',
     title: 'Technical Blogs & Hydraulic Guides | Ambica',
-    description: 'Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, ISO 4406 filtration, and wood panel plant maintenance guides.',
+    description: 'Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, proportional valves, and wood panel plant maintenance guides.',
     image: `${domain}/images/og-image.jpg`,
     priority: '0.9',
     changefreq: 'weekly',
