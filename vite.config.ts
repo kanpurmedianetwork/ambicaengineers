@@ -18,6 +18,9 @@ export default defineConfig({
           if (id.includes('node_modules/react') || id.includes('node_modules/react-dom') || id.includes('node_modules/react-router-dom')) {
             return 'vendor-react';
           }
+          if (id.includes('infrastructure/data/blogs.data')) {
+            return 'data-blogs';
+          }
         },
       },
     },

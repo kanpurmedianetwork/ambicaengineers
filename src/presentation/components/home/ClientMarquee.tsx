@@ -51,7 +51,10 @@ export const ClientMarquee: React.FC = () => {
                 <img
                   src={client.imageUrl}
                   alt={client.name}
+                  width={180}
+                  height={60}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
                   onError={(e) => {
                     // Fallback to text label if image fails
@@ -80,7 +83,10 @@ export const ClientMarquee: React.FC = () => {
                 <img
                   src={client.imageUrl}
                   alt={client.name}
+                  width={180}
+                  height={60}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';

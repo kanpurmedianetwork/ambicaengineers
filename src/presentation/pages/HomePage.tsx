@@ -36,14 +36,18 @@ export const HomePage: React.FC = () => {
   // Interactive Hero Component Selector
   const [activeHeroTab, setActiveHeroTab] = useState<'pump' | 'cushion' | 'valve'>('pump');
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [isDesktop, setIsDesktop] = useState(false);
 
   useEffect(() => {
-    if (videoRef.current && typeof window !== 'undefined' && window.innerWidth >= 768) {
-      videoRef.current.defaultMuted = true;
-      videoRef.current.muted = true;
-      videoRef.current.play().catch(() => {
-        // Autoplay may be restricted by browser policy; poster image acts as seamless fallback
-      });
+    if (typeof window !== 'undefined' && window.innerWidth >= 768) {
+      setIsDesktop(true);
+      if (videoRef.current) {
+        videoRef.current.defaultMuted = true;
+        videoRef.current.muted = true;
+        videoRef.current.play().catch(() => {
+          // Autoplay may be restricted by browser policy; poster image acts as seamless fallback
+        });
+      }
     }
   }, []);
 
@@ -92,20 +96,25 @@ export const HomePage: React.FC = () => {
       <SEOHead canonicalPath="/" />
       {/* High-Contrast Executive Navy Hero Banner with Engineering Video */}
       <section className="relative bg-[#0A0F1D] text-white pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden border-b border-slate-800">
-        {/* Cinematic Background Engineering Video */}
+        {/* Cinematic Background Engineering Video (Desktop only, lazy progressive enhancement) */}
+        {isDesktop && (
+          <div className="hidden md:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <video
+              ref={videoRef}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="none"
+              poster="/images/products/continuous-line-machinery.webp"
+              className="w-full h-full object-cover object-center scale-105 opacity-65 filter contrast-120 brightness-95"
+            >
+              <source src="/videos/hero-engineering.webm" type="video/webm" />
+            </video>
+          </div>
+        )}
+        {/* Ambient Industrial Mesh Gradients (Mobile & Desktop) */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-          <video
-            ref={videoRef}
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="none"
-            poster="/images/products/continuous-line-machinery.webp"
-            className="w-full h-full object-cover object-center scale-105 opacity-65 filter contrast-120 brightness-95"
-          >
-            <source src="/videos/hero-engineering.webm" media="(min-width: 768px)" type="video/webm" />
-          </video>
           {/* Multi-layered dark cinematic gradient overlays for pristine contrast */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#0A0F1D] via-[#0A0F1D]/70 via-50% to-[#0A0F1D]/30" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1D] via-transparent via-50% to-transparent" />
