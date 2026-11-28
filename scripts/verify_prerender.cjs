@@ -205,6 +205,26 @@ const deepGrepChecks = [
     file: 'dist/blogs/hydraulic-axial-piston-pump-selection-guide/index.html',
     terms: ['Swashplate Operating Mechanics', 'Bosch Rexroth A10VSO', 'Huade HD-A10VSO', 'Engineering FAQ'],
   },
+  {
+    path: '/blogs/rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide',
+    file: 'dist/blogs/rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide/index.html',
+    terms: ['Dimensional &amp; Mechanical Interchangeability', 'Bosch Rexroth A10VSO', 'Huade HD-A10VSO', 'BlogPosting', 'FAQPage'],
+  },
+  {
+    path: '/blogs/hydraulic-press-cylinder-tonnage-calculation-seal-maintenance',
+    file: 'dist/blogs/hydraulic-press-cylinder-tonnage-calculation-seal-maintenance/index.html',
+    terms: ['Hydraulic Press Tonnage', 'Pre-Fill Decompression Valves', 'PTFE Chevron Packing', 'FAQPage'],
+  },
+  {
+    path: '/blogs/short-cycle-laminate-press-troubleshooting-melamine-cushion-pads',
+    file: 'dist/blogs/short-cycle-laminate-press-troubleshooting-melamine-cushion-pads/index.html',
+    terms: ['Melamine Resin Flow', 'Diagnostic Guide: Short Cycle Press Defects', 'Silicone-Copper Composites', 'FAQPage'],
+  },
+  {
+    path: '/blogs/directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout',
+    file: 'dist/blogs/directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout/index.html',
+    terms: ['Inrush Current Phenomenon', 'Wet-Armature Construction', 'CETOP 03', 'FAQPage'],
+  },
 ];
 
 deepGrepChecks.forEach((check) => {

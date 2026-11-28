@@ -424,5 +424,390 @@ export const blogsData: BlogPost[] = [
         answer: 'Using an infrared thermographic camera is the quickest non-intrusive method. A leaking proportional or relief valve continuously discharging fluid to the tank line exhibits an elevated local heat signature compared to surrounding manifold blocks.'
       }
     ]
+  },
+  {
+    id: 'blog-6',
+    slug: 'rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide',
+    title: 'Rexroth A10VSO vs Huade HD-A10VSO: Complete Technical Interchange & Sizing',
+    metaTitle: 'Rexroth A10VSO vs Huade HD-A10VSO Guide | Ambica',
+    metaDescription: 'Engineering interchange guide for Bosch Rexroth A10VSO and Huade HD-A10VSO: flange dimensions, shaft splines, compensator controls, and supply in India.',
+    category: 'Hydraulics & Pumps',
+    readTime: '7 min read',
+    publishedAt: '2026-11-24',
+    updatedAt: '2026-11-28',
+    author: {
+      name: 'Mohit Chhajer',
+      role: 'Chief Technical Director, Fluid Power Systems'
+    },
+    featuredImage: '/images/products/huade-a10vso.webp',
+    imageAlt: 'Huade HD-A10VSO Variable Displacement Axial Piston Pump Bolt-on Replacement for Bosch Rexroth A10VSO',
+    summary: 'An authoritative OEM cross-referencing and specification guide for Indian industrial plant engineers. Details 100% mechanical, hydraulic, and dimensional interchangeability between Bosch Rexroth A10VSO and Huade HD-A10VSO series pumps across frame sizes 18 to 140 cc/rev.',
+    keywords: [
+      'Rexroth A10VSO vs Huade HD-A10VSO',
+      'Huade hydraulic pump distributor India',
+      'A10VSO pump shaft dimensions',
+      'DFR1 load sensing compensator',
+      'Rexroth pump drop-in replacement',
+      'hydraulic press axial piston pump'
+    ],
+    relatedProductSlugs: [
+      'bosch-rexroth-a10vso-axial-piston-pump',
+      'huade-hd-a10vso-variable-pump',
+      'huade-ycy-axial-piston-pump',
+      'bosch-rexroth-a4vso-heavy-duty-pump'
+    ],
+    sections: [
+      {
+        id: 'dimensional-interchangeability',
+        title: '1. Dimensional & Mechanical Interchangeability (SAE & ISO Standards)',
+        content: [
+          'For plant maintenance directors and hydraulic system integrators in India, unplanned machine downtime caused by a failed variable displacement axial piston pump demands an immediate bolt-on solution. Huade Hydraulic manufactures the HD-A10VSO series under direct licensed German manufacturing blueprints, providing 100% mechanical and dimensional equivalence to Bosch Rexroth A10VSO series 31 and 32 units.',
+          'Crucially, mounting flange pilot diameters, bolt-hole pitch circle diameters (PCD), drive shaft extensions (both cylindrical keyed and ANSI B92.1a involute spline), and SAE J518 4-bolt split flange port dimensions match the Rexroth original to within 0.01 mm tolerances. Factory pipework, bell housings, and flexible couplings remain completely untouched during retrofit.'
+        ],
+        table: {
+          caption: 'Mechanical Sizing & Dimensional Comparison: Bosch Rexroth A10VSO vs Huade HD-A10VSO',
+          headers: ['Displacement (cc/rev)', 'Nominal / Peak Pressure', 'SAE 2-Bolt Flange Pilot', 'Spline Shaft (ANSI B92.1a)', 'Suction Port (SAE J518)', 'Pressure Port (SAE J518)'],
+          rows: [
+            ['18 cc/rev', '280 bar / 350 bar', '82.55 mm (SAE-A)', '3/4 in, 11T, 16/32 DP', '1 in Code 61 (3000 PSI)', '1/2 in Code 62 (6000 PSI)'],
+            ['28 cc/rev', '280 bar / 350 bar', '101.6 mm (SAE-B)', '7/8 in, 13T, 16/32 DP', '1-1/4 in Code 61', '3/4 in Code 62 (6000 PSI)'],
+            ['45 cc/rev', '280 bar / 350 bar', '101.6 mm (SAE-B)', '1 in, 15T, 16/32 DP', '1-1/2 in Code 61', '1 in Code 62 (6000 PSI)'],
+            ['71 cc/rev', '280 bar / 350 bar', '127.0 mm (SAE-C)', '1-1/4 in, 14T, 12/24 DP', '2 in Code 61', '1-1/4 in Code 62'],
+            ['100 cc/rev', '280 bar / 350 bar', '127.0 mm (SAE-C)', '1-1/2 in, 17T, 12/24 DP', '2-1/2 in Code 61', '1-1/4 in Code 62'],
+            ['140 cc/rev', '280 bar / 350 bar', '152.4 mm (SAE-D)', '1-3/4 in, 13T, 8/16 DP', '3 in Code 61', '1-1/4 in Code 62']
+          ]
+        }
+      },
+      {
+        id: 'compensator-control-modes',
+        title: '2. Compensator Control Matching: DR, DFR/DFR1, & DRG Valves',
+        content: [
+          'A common concern when substituting variable axial piston pumps is matching the dynamic response of the hydraulic control compensator. Huade HD-A10VSO pumps utilize the exact modular compensator blocks found on Rexroth units, making adjustment protocols identical.',
+          'The standard DR pressure controller limits maximum circuit pressure by destroke control. The DFR and DFR1 load-sensing compensators feature an internal flow control spool that maintains a constant pressure differential (typically pre-set at Δp = 14 to 22 bar) across an external proportional valve orifice, ensuring load-independent flow regulation.'
+        ],
+        callout: {
+          type: 'tip',
+          title: 'Load-Sensing Setup Protocol',
+          text: 'When installing a Huade HD-A10VSO with DFR1 control on existing press lines, bleed air from the X-port load-sense pilot line before commissioning. Trapped air in the pilot orifice induces pressure oscillations and erratic flow throttling.'
+        }
+      },
+      {
+        id: 'commercial-availability-seal-kits',
+        title: '3. Lead Times, Commercial Economics & Seal Kit Interchangeability',
+        content: [
+          'In continuous industrial facilities such as plywood hot presses, particle board lines, and metal forming presses, waiting 16 to 24 weeks for European pump imports is commercially unsustainable. Ambica Engineers maintains ready ex-stock inventory of Huade HD-A10VSO pumps across popular displacements (28, 45, 71, 100, 140 cc/rev) with immediate dispatch across India.',
+          'Furthermore, internal wear components — including rotary cylinder barrels, valve plates, piston slippers, and FKM/Viton shaft seal kits — share identical metallurgical specifications and geometries, allowing plant engineering teams to standardize inventory.'
+        ],
+        callout: {
+          type: 'info',
+          title: 'Case Drain Pressure Threshold',
+          text: 'For both Rexroth and Huade A10VSO units, peak case drain line pressure must not exceed 0.5 bar (7 PSI) above reservoir pressure. Always pipe the case drain line directly to tank below fluid level without check valves.'
+        }
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can Huade HD-A10VSO directly replace Bosch Rexroth A10VSO without piping modifications?',
+        answer: 'Yes. Huade HD-A10VSO series shares identical SAE/ISO mounting flanges, drive shaft splines, port center-to-center distances, and control blocks (DR, DFR1) with Bosch Rexroth A10VSO, enabling 100% bolt-on interchangeability.'
+      },
+      {
+        question: 'Are internal rotating groups and slipper pads interchangeable between Rexroth and Huade?',
+        answer: 'Yes. The rotary group components, including piston slippers, brass cylinder blocks, control plates, and swashplate cradles, are manufactured to licensed German geometric specifications and can be interchanged directly.'
+      },
+      {
+        question: 'What is the typical delivery timeframe for Huade HD-A10VSO replacement pumps in India?',
+        answer: 'Ambica Engineers stocks standard 28, 45, 71, 100, and 140 cc/rev Huade HD-A10VSO pumps in India for same-day or next-day dispatch, reducing downtime from several months down to 24 to 48 hours.'
+      },
+      {
+        question: 'What case drain pressure limit applies to Huade and Rexroth A10VSO pumps?',
+        answer: 'The case drain pressure inside the pump casing must never exceed 0.5 bar continuous to protect the shaft lip seal. The drain line must run unobstructed into the reservoir below the minimum oil level.'
+      }
+    ]
+  },
+  {
+    id: 'blog-7',
+    slug: 'hydraulic-press-cylinder-tonnage-calculation-seal-maintenance',
+    title: 'Hydraulic Press Cylinder Sizing: Tonnage Formulas, Stroke Speed & Seal Care',
+    metaTitle: 'Hydraulic Cylinder Tonnage & Seal Guide | Ambica',
+    metaDescription: 'Hydraulic cylinder tonnage formulas, press closing speed rules, ram scoring prevention, and PTFE chevron packing seal maintenance for industrial presses.',
+    category: 'Hydraulics & Pumps',
+    readTime: '8 min read',
+    publishedAt: '2026-11-25',
+    updatedAt: '2026-11-28',
+    author: {
+      name: 'Mohit Chhajer',
+      role: 'Chief Technical Director, Fluid Power Systems'
+    },
+    featuredImage: '/images/products/multi-opening-hot-press.webp',
+    imageAlt: 'Multi-Opening High Tonnage Hydraulic Press Ram Cylinder and Pre-Fill Decompression Valve Assembly',
+    summary: 'A rigorous fluid power engineering tutorial on calculating hydraulic cylinder clamping force, sizing pre-fill valves for rapid gravity daylight closing, diagnosing internal piston bypass drift, and selecting high-pressure PTFE chevron seal packings.',
+    keywords: [
+      'hydraulic cylinder tonnage formula',
+      'hydraulic press closing speed calculation',
+      'hydraulic ram scoring repair',
+      'PTFE chevron packing replacement',
+      'pre-fill valve press decompression',
+      'multi-ram hydraulic press synchronization'
+    ],
+    relatedProductSlugs: [
+      'multi-opening-hot-press-system',
+      'polyhydron-1r-2r-radial-piston-pump',
+      'continuous-production-processing-line',
+      'proportional-servo-directional-valve'
+    ],
+    sections: [
+      {
+        id: 'tonnage-calculation-formulas',
+        title: '1. Hydraulic Press Tonnage & Cylinder Force Calculation Formulas',
+        content: [
+          'Accurate calculation of hydraulic press tonnage is the foundation of machine sizing, platen structural integrity, and product quality. In compression molding, laminating, and metal stamping, insufficient tonnage causes product under-compaction, while over-pressurizing damages dies and causes platen deflection.',
+          'The theoretical clamping force F generated by a hydraulic ram is governed by Pascal\'s law, expressed as Force = Pressure × Area. In metric industrial standards:'
+        ],
+        callout: {
+          type: 'info',
+          title: 'Cylinder Tonnage Equation',
+          text: 'Force (Metric Tons) = [Pressure (bar) × π × (Bore Diameter in mm)²] / (4 × 98066.5). For practical shop calculations: Tonnage (MT) ≈ [Pressure (kg/cm²) × Area (cm²)] / 1000.'
+        },
+        table: {
+          caption: 'Theoretical Clamping Force (Metric Tons) across Standard Hydraulic Press Pressures',
+          headers: ['Ram Diameter (mm)', 'Bore Area (cm²)', 'Force @ 160 Bar (MT)', 'Force @ 210 Bar (MT)', 'Force @ 280 Bar (MT)', 'Force @ 315 Bar (MT)'],
+          rows: [
+            ['200 mm', '314.16 cm²', '51.2 MT', '67.2 MT', '89.7 MT', '100.9 MT'],
+            ['250 mm', '490.87 cm²', '80.1 MT', '105.1 MT', '140.1 MT', '157.7 MT'],
+            ['300 mm', '706.86 cm²', '115.3 MT', '151.4 MT', '201.9 MT', '227.1 MT'],
+            ['350 mm', '962.11 cm²', '156.9 MT', '206.0 MT', '274.7 MT', '309.0 MT'],
+            ['400 mm', '1256.64 cm²', '205.0 MT', '269.1 MT', '358.8 MT', '403.6 MT'],
+            ['500 mm', '1963.50 cm²', '320.3 MT', '420.4 MT', '560.6 MT', '630.7 MT']
+          ]
+        }
+      },
+      {
+        id: 'press-speed-prefill-valves',
+        title: '2. Press Closing Speed Dynamics & Pre-Fill Decompression Valves',
+        content: [
+          'High-tonnage industrial presses cannot rely solely on hydraulic pump delivery for the initial rapid daylight closing stroke; filling a 400 mm cylinder moving at 100 mm/sec would require an impractically massive 750 L/min pump.',
+          'Instead, presses employ gravity daylight descent or auxiliary high-speed kicker cylinders combined with overhead pre-fill suction valves. The pre-fill valve opens during gravity travel, allowing oil to pre-fill the main cylinder directly from an elevated header tank under atmospheric pressure. Upon platen contact, the pre-fill valve closes instantly, and high-pressure radial or axial piston pumps intensify circuit pressure up to 315 bar.'
+        ],
+        callout: {
+          type: 'warning',
+          title: 'Controlled Decompression Mandate',
+          text: 'Opening a pre-fill valve while main cylinder fluid is compressed at 250+ bar will cause violent hydraulic shockwaves, shearing manifold bolts and rupturing cylinder weldments. Always integrate a proportional or stepped decompression valve to vent 90% of pressure before shifting the pre-fill spool.'
+        }
+      },
+      {
+        id: 'chevron-packing-seal-care',
+        title: '3. PTFE Chevron Packing Maintenance & Ram Scoring Prevention',
+        content: [
+          'In continuous hot press environments, hydraulic rams operate in close proximity to heated platens (180°C to 220°C). Conventional polyurethane U-cup rod seals rapidly suffer thermal degradation, hardening, and extrusion under these conditions.',
+          'Heavy industrial presses rely on multi-ring chevron V-packing seal sets composed of alternating PTFE-impregnated fabric and fluoroelastomer (FKM) rings supported by bronze anti-extrusion rings. Chevron packings feature adjustable gland followers, allowing maintenance teams to take up wear without immediate repacking.'
+        ],
+        callout: {
+          type: 'tip',
+          title: 'Preventing Chrome Ram Rod Scoring',
+          text: 'Over 80% of chevron packing leaks are initiated by abrasive dust settling on extending rams. Inspect brass wiper scrapers monthly. If chrome plating shows micro-scoring, dress the ram with 1200-grit emery cloth and an orbital polisher to prevent seal shredding.'
+        }
+      }
+    ],
+    faqs: [
+      {
+        question: 'How do you calculate the metric tonnage of a hydraulic press cylinder?',
+        answer: 'Multiply system operating pressure (in kg/cm²) by the piston ram surface area (π × radius² in cm²), then divide by 1000. For example, a 300 mm (30 cm) diameter cylinder operating at 250 bar (≈255 kg/cm²) delivers (255 × 3.1416 × 15²) / 1000 ≈ 180.2 Metric Tons.'
+      },
+      {
+        question: 'Why do hydraulic press cylinders drift down during high-pressure holding?',
+        answer: 'Cylinder drift is primarily caused by internal bypass leakage across deteriorated piston seals, micro-leaks in seat-type check or cartridge logic valves, or weeping decompression poppet seats in the press manifold.'
+      },
+      {
+        question: 'What causes premature scoring on hard-chrome hydraulic ram rods?',
+        answer: 'Rod scoring is typically caused by airborne wood fiber or abrasive grit bypassing a worn wiper seal, hydraulic fluid particulate contamination exceeding ISO 4406 limits, or mechanical platen guide misalignment creating lateral side loads.'
+      },
+      {
+        question: 'What type of seals are best suited for 315-bar continuous hot press operations?',
+        answer: 'Adjustable multi-ring chevron packing sets (V-packings) made from reinforced PTFE and fabric-reinforced FKM (Viton) with phosphor bronze support rings provide superior heat tolerance (up to 200°C) and extreme pressure containment.'
+      }
+    ]
+  },
+  {
+    id: 'blog-8',
+    slug: 'short-cycle-laminate-press-troubleshooting-melamine-cushion-pads',
+    title: 'Short Cycle Laminate Press Troubleshooting: Melamine Defects & Pressure Flow',
+    metaTitle: 'Short Cycle Press Melamine Defect Guide | Ambica',
+    metaDescription: 'Eliminate melamine burning, surface telegraphing, and platen warping in short cycle laminate presses with European silicone-copper cushion pad technology.',
+    category: 'Hot Press Technology',
+    readTime: '7 min read',
+    publishedAt: '2026-11-26',
+    updatedAt: '2026-11-28',
+    author: {
+      name: 'Ambica Technical Engineering Desk',
+      role: 'Wood Panel & Press Platen Specialists'
+    },
+    featuredImage: '/images/products/cushion-pad-detail.webp',
+    imageAlt: 'Woven European Silicone Copper Composite Cushion Pad Texture for Short Cycle Hot Press Platen Thermal Equalization',
+    summary: 'A practical plant floor troubleshooting manual for laminate, pre-lam particle board, and MDF manufacturing facilities. Explains root causes of resin haze, orange peel, platen micro-deflection, and how modern composite silicone-copper cushion pads extend stainless steel press plate longevity.',
+    keywords: [
+      'short cycle press troubleshooting',
+      'melamine laminate burning prevention',
+      'silicon copper cushion pad lifespan',
+      'laminate press platen temperature equalization',
+      'press plate orange peel defect',
+      'decorative laminate resin flow'
+    ],
+    relatedProductSlugs: [
+      'cushion-pad-silicon-copper',
+      'stainless-steel-textured-press-plates',
+      'platen-thermal-insulation-boards',
+      'multi-opening-hot-press-system'
+    ],
+    sections: [
+      {
+        id: 'melamine-resin-curing-kinetics',
+        title: '1. Physics of Melamine Resin Flow & Platen Micro-Deflection',
+        content: [
+          'In short-cycle hot presses manufacturing decorative laminates, compact laminates, and melamine-faced MDF or particle boards, the pressing window is extremely brief — typically 18 to 45 seconds at platen temperatures between 190°C and 215°C.',
+          'During this brief cycle, melamine-formaldehyde resin impregnated in the decorative overlay paper must liquefy, flow evenly across micro-valleys in the stainless steel textured plate, and polycondense into an impervious hard thermoset matrix. If specific pressure varies by even 10% across the board surface due to platen deflection or uneven buffer pads, resin cure kinetics diverge radically, producing unsightly visual flaws.'
+        ]
+      },
+      {
+        id: 'laminate-defect-troubleshooting-matrix',
+        title: '2. Root Cause Troubleshooting Matrix for Pressing Defects',
+        content: [
+          'Plant supervisors frequently misdiagnose resin flaws as chemical formulation problems when they are actually rooted in mechanical pressure and thermal transfer imbalances. The engineering matrix below details common defects and corrective shop-floor actions.'
+        ],
+        table: {
+          caption: 'Diagnostic Guide: Short Cycle Press Defects, Root Causes & Corrective Actions',
+          headers: ['Defect Symptom', 'Visual Appearance', 'Underlying Physical Cause', 'Corrective Engineering Action'],
+          rows: [
+            ['Melamine Burning / Yellowing', 'Localized dark yellow or brown patches on light decors', 'Thermal hotspot / pressure concentration exceeding 45 kg/cm²', 'Install high-conductivity silicone-copper cushion pad; calibrate platen surface temp'],
+            ['White Resin Haze', 'Milky cloudy spots, lack of optical clarity', 'Incomplete resin liquefaction from delayed heat transfer', 'Increase press cycle dwell by 2-3 sec or replace hardened compacted cushion pad'],
+            ['Telegraphing / Core Show-through', 'Rough core particle outline visible on surface', 'Uneven specific pressure transfer across particle voids', 'Upgrade buffer to multi-strand European silicone pad with high elastic memory'],
+            ['Orange Peel Texture', 'Micro-dimpling resembling citrus skin', 'Premature resin surface gelation before pressure peak', 'Verify hydraulic ramp-up speed; adjust proportional pressure valve ramp rate'],
+            ['Press Plate Indentation', 'Permanent depression marks on chrome plate', 'Rigid buffer bottoming out over localized dust debris', 'Maintain automatic air-knife plate cleaning; avoid rigid brass mesh pads']
+          ]
+        }
+      },
+      {
+        id: 'cushion-pad-architecture',
+        title: '3. Why European Silicone-Copper Composites Outperform Brass Mesh',
+        content: [
+          'Historically, press lines utilized woven brass mesh or multi-layered kraft cardboard pads between the hot platen and the chrome press plate. However, cardboard compresses permanently within 10 operating days, losing its elastic cushioning memory. Brass wire mesh suffers from metal fatigue, work-hardening, and localized weave indentation that telegraphs onto finished laminates.',
+          'Modern European cushion pads resolve this dilemma through a synergistic hybrid matrix: bundles of twisted high-purity copper wires conduct heat instantaneously (thermal conductivity > 200 W/m·K), while heat-vulcanized red silicone elastomer absorbs up to 0.4 mm of platen non-parallelism without permanent deformation.'
+        ],
+        callout: {
+          type: 'tip',
+          title: 'Pad Longevity & Cost Efficiency',
+          text: 'Ambica European-grade silicone-copper cushion pads routinely withstand 120,000 to 180,000 press cycles. In addition, their uniform pressure dampening extends the service life of expensive German and Italian textured press plates by up to 300%.'
+        }
+      }
+    ],
+    faqs: [
+      {
+        question: 'What causes melamine paper to burn or yellow during short cycle hot pressing?',
+        answer: 'Melamine burning is caused by excessive localized temperature (hotspots exceeding 215°C) or severe pressure concentration spikes resulting from uneven, compacted, or worn buffer pads.'
+      },
+      {
+        question: 'How frequently should cushion pads be inspected or rotated in short cycle presses?',
+        answer: 'Inspect cushion pad thickness with a vernier caliper monthly across 9 surface grid points. A thickness variation exceeding 15% across the pad indicates elastomer fatigue and signals replacement time.'
+      },
+      {
+        question: 'Can damaged textured stainless steel press plates be repaired or protected?',
+        answer: 'Light scratches can be polished, but severe platen indentations cannot be repaired on textured finishes. The most cost-effective prevention is deploying resilient silicone-copper cushion pads that absorb pressure spikes.'
+      },
+      {
+        question: 'What specific pressure (kg/cm²) is recommended for decorative laminate pressing?',
+        answer: 'Standard decorative melamine boards require specific pressure between 25 and 35 kg/cm². High-pressure compact laminates require between 70 and 100 kg/cm² depending on sheet thickness and resin formulation.'
+      }
+    ]
+  },
+  {
+    id: 'blog-9',
+    slug: 'directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout',
+    title: 'Directional Solenoid Valve Guide: Spool Sticking, AC/DC Coils & Hydraulic Shock',
+    metaTitle: 'Solenoid Valve Troubleshooting Guide | Ambica',
+    metaDescription: 'Directional control valve troubleshooting: why AC solenoid coils burn out, resolving valve spool sticking, and CETOP 03/05 mounting torque specifications.',
+    category: 'Valves & Control',
+    readTime: '7 min read',
+    publishedAt: '2026-11-27',
+    updatedAt: '2026-11-28',
+    author: {
+      name: 'Mohit Chhajer',
+      role: 'Chief Technical Director, Fluid Power Systems'
+    },
+    featuredImage: '/images/products/nachi-ss-g01-solenoid.webp',
+    imageAlt: 'Nachi SS-G01 Wet Armature Directional Solenoid Valve CETOP 03 Subplate Mounted',
+    summary: 'An in-depth technical diagnostics guide on industrial directional control valves. Covers electrical impedance surges in AC vs DC coils, silting-induced spool seizure, maximum allowable tank line backpressure, and wet-armature solenoid advantages.',
+    keywords: [
+      'directional solenoid valve troubleshooting',
+      'solenoid valve coil burnout reason',
+      'hydraulic spool sticking cause',
+      'Nachi wet armature valve',
+      'CETOP 03 NG6 mounting torque',
+      'hydraulic valve tank line backpressure'
+    ],
+    relatedProductSlugs: [
+      'nachi-ss-g01-wet-solenoid-directional-valve',
+      'nachi-sa-g03-wet-solenoid-directional-valve',
+      'modular-sandwich-valves-cetop',
+      'proportional-servo-directional-valve'
+    ],
+    sections: [
+      {
+        id: 'ac-vs-dc-coil-burnout',
+        title: '1. Why AC Solenoid Coils Burn Out: The Inrush Current Phenomenon',
+        content: [
+          'A burnt, blistered solenoid coil is one of the most frequent electrical failure reports in industrial fluid power. However, maintenance electricians often fail to recognize that in AC-powered directional valves (e.g., 110V or 220V AC), coil burnout is almost always a secondary symptom of a mechanically jammed hydraulic spool.',
+          'AC solenoids depend on inductive reactance (XL = 2πfL) to regulate electrical current. When the coil is initially energized, the movable armature is separated from the stationary pole piece by an air gap, creating low magnetic permeability and drawing a massive inrush current (5 to 7 times the steady-state holding current).',
+          'If silt, varnish, or a contaminated oil particle jams the valve spool mid-stroke, the armature cannot seat against the pole face. The current remains locked at the high inrush level, causing coil windings to exceed thermal insulation limits and burn out within 45 to 90 seconds. Conversely, DC coils maintain constant resistance (R = V/I) regardless of spool position, making DC solenoids immune to inrush burnout.'
+        ]
+      },
+      {
+        id: 'wet-armature-engineering',
+        title: '2. Wet-Armature Construction: Nachi SS-G01 / SA-G03 Advantages',
+        content: [
+          'Conventional dry-type solenoid valves utilize dynamic rubber push-pin seals to separate pressurized hydraulic oil from the electrical core tube. These dynamic seals introduce significant friction, wear out rapidly under high-cycle press operations, and cause external oil weeping into electrical junction boxes.',
+          'Modern wet-armature valves, such as the Nachi SS-G01 (CETOP 03 / NG6) and SA-G03 (CETOP 05 / NG10) series, submerge the armature completely in system hydraulic fluid inside a sealed stainless steel core tube. The fluid cushions core movement, dissipates heat directly into the circulating oil, and eliminates dynamic push-pin seals entirely, delivering over 30 million reliable switching cycles.'
+        ],
+        table: {
+          caption: 'Engineering Comparison: Nachi Wet Armature vs Conventional Dry Armature Directional Valves',
+          headers: ['Design Parameter', 'Nachi Wet Armature (SS-G01 / SA-G03)', 'Conventional Dry Armature Valve'],
+          rows: [
+            ['Dynamic Push-Pin Seals', 'None (Hermetically sealed core tube)', 'Dynamic O-ring / U-cup seal required'],
+            ['Spool Switching Noise', 'Cushioned by oil bath (Low dB)', 'Metallic impact click on each shift'],
+            ['Mechanical Switching Life', 'Up to 30,000,000 cycles', '5,000,000 to 10,000,000 cycles'],
+            ['Coil Overheating Risk', 'Oil immersion accelerates heat dissipation', 'Air-cooled only; high thermal stress'],
+            ['External Leakage Risk', 'Zero dynamic seal leakage', 'Prone to weep past worn push pins']
+          ]
+        }
+      },
+      {
+        id: 'subplate-mounting-backpressure',
+        title: '3. Subplate Mounting Protocols & Tank Line Backpressure Limits',
+        content: [
+          'Two critical mechanical factors govern directional valve operating reliability: subplate flatness and tank line (T-port) backpressure limits.',
+          'When bolting a CETOP valve to a manifold block, uneven tightening distorts the precision cast valve bore, pinching the spool and causing immediate sticking. Always use a calibrated torque wrench and follow a diagonal criss-cross tightening pattern: 9.0 Nm for CETOP 03 (NG6 / M5 bolts) and 15.0 Nm for CETOP 05 (NG10 / M6 bolts). Subplate surface flatness must be within 0.01 mm per 100 mm with surface roughness Ra ≤ 0.8 µm.'
+        ],
+        callout: {
+          type: 'warning',
+          title: 'Maximum Allowable Tank Pressure',
+          text: 'The wet armature tube is rated for a maximum internal pressure of 140 bar for DC valves and 100 bar for AC valves. Tank lines subject to high pressure surges from accumulator dumps or cylinder decompression must be routed via dedicated unrestricted return lines directly to reservoir.'
+        }
+      }
+    ],
+    faqs: [
+      {
+        question: 'Why did my AC hydraulic solenoid valve coil suddenly burn out and smoke?',
+        answer: 'AC solenoids draw 5 to 7 times normal holding current during initial stroke. If a contaminated oil particle or distorted manifold jams the valve spool mid-travel, the coil draws continuous inrush current and burns out within 60 seconds.'
+      },
+      {
+        question: 'How do you manually unstick a jammed directional control valve spool?',
+        answer: 'De-energize the coil and isolate hydraulic pressure. Use a blunt 3 mm brass rod to press the manual override pin located at the end of the solenoid core. If the spool moves stiffly, dismantle the valve and wash the bore in solvent.'
+      },
+      {
+        question: 'What is the advantage of Nachi wet-type solenoid valves over standard valves?',
+        answer: 'Nachi wet armature valves submerge the core in system oil, eliminating dynamic push-pin seals, reducing switching impact noise, enhancing coil cooling, and extending operational life to 30+ million cycles.'
+      },
+      {
+        question: 'What mounting bolt torque should be used for CETOP 03 (NG6) directional valves?',
+        answer: 'Torque M5 Grade 12.9 mounting socket head cap screws to 9.0 Nm (6.6 ft-lb) using a crosswise diagonal sequence. Over-torquing distorts the valve body and binds the spool.'
+      }
+    ]
   }
 ];

@@ -294,4 +294,28 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/blogs/rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/blogs/hydraulic-press-cylinder-tonnage-calculation-seal-maintenance</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/blogs/short-cycle-laminate-press-troubleshooting-melamine-cushion-pads</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/blogs/directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

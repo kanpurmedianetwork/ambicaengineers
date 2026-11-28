@@ -65,6 +65,91 @@ export const BlogPostPage: React.FC = () => {
         type="article"
       />
 
+      {/* Structured Schema.org Data for SEO, AEO & GEO Crawlers */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BlogPosting',
+              '@id': `https://www.ambicaengineers.in/blogs/${post.slug}#article`,
+              headline: post.title,
+              description: post.metaDescription,
+              image: post.featuredImage.startsWith('http')
+                ? post.featuredImage
+                : `https://www.ambicaengineers.in${post.featuredImage}`,
+              datePublished: post.publishedAt,
+              dateModified: post.updatedAt,
+              author: {
+                '@type': 'Person',
+                name: post.author.name,
+                jobTitle: post.author.role,
+                worksFor: {
+                  '@type': 'Organization',
+                  name: 'Ambica Engineers & Lubricants Ltd',
+                  url: 'https://www.ambicaengineers.in',
+                },
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: 'Ambica Engineers & Lubricants Ltd',
+                logo: {
+                  '@type': 'ImageObject',
+                  url: 'https://www.ambicaengineers.in/images/logo.png',
+                },
+              },
+              mainEntityOfPage: {
+                '@type': 'WebPage',
+                '@id': `https://www.ambicaengineers.in/blogs/${post.slug}`,
+              },
+              keywords: post.keywords.join(', '),
+              articleSection: post.category,
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                {
+                  '@type': 'ListItem',
+                  position: 1,
+                  name: 'Home',
+                  item: 'https://www.ambicaengineers.in/',
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Technical Guides',
+                  item: 'https://www.ambicaengineers.in/blogs',
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: post.title,
+                  item: `https://www.ambicaengineers.in/blogs/${post.slug}`,
+                },
+              ],
+            },
+            ...(post.faqs && post.faqs.length > 0
+              ? [
+                  {
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: post.faqs.map((faq) => ({
+                      '@type': 'Question',
+                      name: faq.question,
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: faq.answer,
+                      },
+                    })),
+                  },
+                ]
+              : []),
+          ]),
+        }}
+      />
+
       {/* Article Header & Breadcrumbs */}
       <section className="relative bg-[#0A0F1D] text-white border-b border-slate-800 pt-32 pb-14 px-4 sm:px-6 lg:px-8 overflow-hidden">
         {/* Ambient Top Glow & Engineering Precision Grid */}
