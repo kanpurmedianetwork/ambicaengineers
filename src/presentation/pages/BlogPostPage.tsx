@@ -82,14 +82,9 @@ export const BlogPostPage: React.FC = () => {
               datePublished: post.publishedAt,
               dateModified: post.updatedAt,
               author: {
-                '@type': 'Person',
+                '@type': 'Organization',
                 name: post.author.name,
-                jobTitle: post.author.role,
-                worksFor: {
-                  '@type': 'Organization',
-                  name: 'Ambica Engineers & Lubricants Ltd',
-                  url: 'https://www.ambicaengineers.in',
-                },
+                url: 'https://www.ambicaengineers.in',
               },
               publisher: {
                 '@type': 'Organization',
@@ -435,8 +430,11 @@ export const BlogPostPage: React.FC = () => {
                 <div className="text-base font-bold text-slate-900">
                   {post.author.name}
                 </div>
+                <div className="text-xs font-semibold text-[#EF7D01] font-mono">
+                  {post.author.role}
+                </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Published by Ambica Engineers &amp; Lubricants Ltd. With 44+ years of industrial legacy across India, our engineering desk assists manufacturing plants with OEM hydraulic sourcing, thermal cushion pad sizing, and rapid breakdown support.
+                  Authored by the engineers who build, service, and commission industrial hydraulic systems and wood panel press lines at Ambica Engineers &amp; Lubricants Ltd. With 44+ years of industrial legacy across India, our engineering desk assists manufacturing plants with OEM hydraulic sourcing, thermal cushion pad sizing, and rapid breakdown support.
                 </p>
               </div>
             </div>

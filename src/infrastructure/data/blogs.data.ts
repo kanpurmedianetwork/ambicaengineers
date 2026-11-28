@@ -12,8 +12,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-10-12',
     updatedAt: '2026-11-20',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/rexroth-a10vso.webp',
     imageAlt: 'Bosch Rexroth A10VSO Variable Displacement Axial Piston Pump for Industrial Hydraulic Presses',
@@ -133,8 +133,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-10-20',
     updatedAt: '2026-11-21',
     author: {
-      name: 'Ambica Engineering Desk',
-      role: 'Press Technology & Cushion Pad Specialists'
+      name: 'Ambica Engineering Team',
+      role: 'Press Technology & Cushion Pad Engineering Team'
     },
     featuredImage: '/images/products/cushion-pad-silicon-copper.webp',
     imageAlt: 'European Silicon and Copper Cushion Pad for Short Cycle Hot Press Laminate Manufacturing',
@@ -217,8 +217,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-10-28',
     updatedAt: '2026-11-22',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/polyhydron-1r-2r.webp',
     imageAlt: 'Polyhydron 1R and 2R Radial Piston High Pressure Pumps for Hydraulic Presses',
@@ -291,8 +291,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-08',
     updatedAt: '2026-11-23',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/proportional-valve.png',
     imageAlt: 'High-Precision Proportional Directional Solenoid Valve with Onboard Electronics (OBE)',
@@ -361,8 +361,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-14',
     updatedAt: '2026-11-23',
     author: {
-      name: 'Ambica Engineering Desk',
-      role: 'Wood Panel Line Machinery Consultants'
+      name: 'Ambica Engineering Team',
+      role: 'Wood Panel Press Machinery Engineering Team'
     },
     featuredImage: '/images/products/continuous-line-machinery.webp',
     imageAlt: 'Continuous Industrial Wood Panel MDF Production Line Hot Press Machinery Spares',
@@ -436,8 +436,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-24',
     updatedAt: '2026-11-28',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/huade-a10vso.webp',
     imageAlt: 'Huade HD-A10VSO Variable Displacement Axial Piston Pump Bolt-on Replacement for Bosch Rexroth A10VSO',
@@ -534,8 +534,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-25',
     updatedAt: '2026-11-28',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/multi-opening-hot-press.webp',
     imageAlt: 'Multi-Opening High Tonnage Hydraulic Press Ram Cylinder and Pre-Fill Decompression Valve Assembly',
@@ -637,8 +637,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-26',
     updatedAt: '2026-11-28',
     author: {
-      name: 'Ambica Technical Engineering Desk',
-      role: 'Wood Panel & Press Platen Specialists'
+      name: 'Ambica Engineering Team',
+      role: 'Laminate Hot Press & Thermal Equalization Team'
     },
     featuredImage: '/images/products/cushion-pad-detail.webp',
     imageAlt: 'Woven European Silicone Copper Composite Cushion Pad Texture for Short Cycle Hot Press Platen Thermal Equalization',
@@ -728,8 +728,8 @@ export const blogsData: BlogPost[] = [
     publishedAt: '2026-11-27',
     updatedAt: '2026-11-28',
     author: {
-      name: 'Mohit Chhajer',
-      role: 'Chief Technical Director, Fluid Power Systems'
+      name: 'Ambica Engineering Team',
+      role: 'Fluid Power & Systems Engineering Team'
     },
     featuredImage: '/images/products/nachi-ss-g01-solenoid.webp',
     imageAlt: 'Nachi SS-G01 Wet Armature Directional Solenoid Valve CETOP 03 Subplate Mounted',

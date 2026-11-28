@@ -198,7 +198,7 @@ const deepGrepChecks = [
   {
     path: '/blogs',
     file: 'dist/blogs/index.html',
-    terms: ['TECHNICAL GUIDES &amp; BLOGS', 'Hydraulics &amp; Pumps', 'Hot Press Technology', 'Mohit Chhajer'],
+    terms: ['TECHNICAL GUIDES &amp; BLOGS', 'Hydraulics &amp; Pumps', 'Hot Press Technology', 'Ambica Engineering Team'],
   },
   {
     path: '/blogs/hydraulic-axial-piston-pump-selection-guide',
