@@ -1,321 +1,584 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.ambicaengineers.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Hydraulic Pumps, Valves &amp; Cushion Pads India | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/about-us</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/about/team-facility.webp</image:loc>
+      <image:title>About Ambica Engineers | Hydraulic Supplier Since 1982</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Hydraulic Pumps, Valves &amp; Spares Catalog | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Rexroth, Polyhydron, Nachi &amp; Huade Stockist | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/solutions/wood-panel</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/cushion-pad-silicon-copper.webp</image:loc>
+      <image:title>Wood Panel &amp; MDF Press Spares India | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/events</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/events/indiawood_2026_01.webp</image:loc>
+      <image:title>Exhibitions &amp; Industrial Expos | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Technical Guides &amp; Hydraulic Engineering Blogs | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/contact</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Contact Ambica Engineers | Noida HQ &amp; Hydraulic RFQ</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/privacy-policy</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Privacy Policy &amp; DPDP Compliance | Ambica Engineers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/hydraulic-pumps</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/rexroth-a10vso.webp</image:loc>
+      <image:title>Hydraulic Pumps Supplier India | Axial &amp; Radial | Ambica</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/hydraulic-motors</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/hydraulic-motor-fixed.png</image:loc>
+      <image:title>Bent-Axis &amp; Plug-In Hydraulic Motors India | Ambica</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/hydraulic-valves</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-ss-g01-solenoid.webp</image:loc>
+      <image:title>Hydraulic Solenoid &amp; Proportional Valves India | Ambica</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/cushion-pads</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/cushion-pad-silicon-copper.webp</image:loc>
+      <image:title>Hot Press Silicone Copper Cushion Pads India | Ambica</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ambicaengineers.in/lubrication-systems</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/gear-pump-mechanics.jpeg</image:loc>
+      <image:title>Hydraulic Oil VG 46/68 &amp; Filtration Units India | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/rexroth</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Bosch Rexroth Hydraulics | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/polyhydron</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Polyhydron Pumps &amp; Valves | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/nachi</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Nachi Hydraulic Pumps &amp; Valves | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/huade</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Huade Hydraulic Pumps &amp; Valves | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/voith</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Voith High-Pressure Pumps | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/brands/veljan</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/og-image.jpg</image:loc>
+      <image:title>Veljan Vane Pumps &amp; Spares | Ambica Engineers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/cushion-pad-silicon-copper</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/cushion-pad-silicon-copper.webp</image:loc>
+      <image:title>European Quality Silicon &amp; Twilled Copper Cushion Pad</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/continuous-production-processing-line</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/continuous-line-machinery.webp</image:loc>
+      <image:title>Continuous Production &amp; Processing Line for MDF &amp; Particle Board</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/multi-opening-hot-press-system</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/multi-opening-hot-press.webp</image:loc>
+      <image:title>Multi-Opening High-Tonnage Hot Press System</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/rotary-airlock-valve-wood</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/directional-valve.png</image:loc>
+      <image:title>Industrial Rotary Airlock Valve &amp; Feeder</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/stainless-steel-textured-press-plates</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/stainless-steel-press-plates-placeholder.webp</image:loc>
+      <image:title>Specialized Stainless Steel Textured Press Plates</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/platen-thermal-insulation-boards</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/platen-insulation-board-placeholder.webp</image:loc>
+      <image:title>High-Temperature Platen Thermal Insulation Boards</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/bosch-rexroth-a10vso-axial-piston-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/rexroth-a10vso.webp</image:loc>
+      <image:title>Bosch Rexroth A10VSO Variable Displacement Axial Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/bosch-rexroth-a4vso-heavy-duty-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/rexroth-a4vso.webp</image:loc>
+      <image:title>Bosch Rexroth A4VSO Heavy-Duty Axial Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/bosch-rexroth-a7vo-bent-axis-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/rexroth-a7vo.webp</image:loc>
+      <image:title>Bosch Rexroth A7VO Variable Displacement Bent Axis Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/huade-hd-a8v-variable-double-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/huade-a8v.webp</image:loc>
+      <image:title>Huade HD-A8V Variable Double Axial Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/huade-hd-a2f-fixed-displacement-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/huade-a2f.webp</image:loc>
+      <image:title>Huade HD-A2F Fixed Displacement Bent Axis Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/huade-ycy-axial-piston-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/huade-ycy-piston-pump.webp</image:loc>
+      <image:title>Huade YCY Variable Axial Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/polyhydron-1r-2r-radial-piston-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/polyhydron-1r-2r.webp</image:loc>
+      <image:title>Polyhydron 1R / 2R High-Pressure Radial Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/nachi-pvs-series-variable-piston-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-pvs.webp</image:loc>
+      <image:title>Nachi PVS Series Variable Displacement Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/voith-ipv-internal-gear-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/voith-ipv.webp</image:loc>
+      <image:title>Voith IPV High-Pressure Internal Gear Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/voith-iph-high-pressure-internal-gear-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/voith-iph.webp</image:loc>
+      <image:title>Voith IPH High-Pressure Internal Gear Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/veljan-t6c-single-vane-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/veljan-t6.webp</image:loc>
+      <image:title>Veljan Denison T6C Single Industrial Vane Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/veljan-t7b-industrial-vane-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/veljan-t7.webp</image:loc>
+      <image:title>Veljan Denison T7B Heavy Duty Industrial Vane Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/nachi-pzs-series-variable-piston-pump</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-pzs.webp</image:loc>
+      <image:title>Nachi PZS Series High-Pressure Variable Piston Pump</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/huade-hd-a2fm-bent-axis-motor</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/hydraulic-radial-motor.webp</image:loc>
+      <image:title>Huade HD-A2FM Bent Axis Fixed Displacement Hydraulic Motor</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/huade-hd-a2fe-plug-in-motor</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/hydraulic-vane-motor.webp</image:loc>
+      <image:title>Huade HD-A2FE Plug-In Fixed Displacement Hydraulic Motor</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/bosch-rexroth-a6vm-variable-displacement-motor</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/hydraulic-motor-variable.png</image:loc>
+      <image:title>Bosch Rexroth A6VM Variable Displacement Bent-Axis Motor</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/bosch-rexroth-a2fe-plug-in-fixed-motor</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/hydraulic-motor-fixed.png</image:loc>
+      <image:title>Bosch Rexroth A2FE Plug-In Fixed Bent-Axis Motor</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/nachi-ss-g01-wet-solenoid-directional-valve</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-ss-g01-solenoid.webp</image:loc>
+      <image:title>Nachi SS-G01 Wet-Type Solenoid Directional Control Valve</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/nachi-sa-g03-wet-solenoid-directional-valve</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/directional-valve.png</image:loc>
+      <image:title>Nachi SA-G03 Wet-Type Solenoid Directional Control Valve</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/modular-sandwich-valves-cetop</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-modular-valve.webp</image:loc>
+      <image:title>Modular Sandwich Stack Valves (CETOP 3 &amp; CETOP 5)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/proportional-servo-directional-valve</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/proportional-valve.png</image:loc>
+      <image:title>Electromagnetic Proportional Directional Valve with On-Board Electronics</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/brenntag-industrial-hydraulic-oil-vg46-68</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/gear-pump-mechanics.jpeg</image:loc>
+      <image:title>Brenntag Premium Anti-Wear Industrial Hydraulic Oil (ISO VG 46 / 68)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/products/mobile-hydraulic-oil-filtration-unit</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/a8v-pump.png</image:loc>
+      <image:title>Mobile High-Efficiency Hydraulic Oil Filtration &amp; Kidney Loop Unit</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/hydraulic-axial-piston-pump-selection-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/rexroth-a10vso.webp</image:loc>
+      <image:title>Axial Piston Pump Selection Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/silicon-copper-cushion-pads-hot-press-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/cushion-pad-silicon-copper.webp</image:loc>
+      <image:title>Silicon &amp; Copper Cushion Pads Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/polyhydron-radial-piston-pump-maintenance-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/polyhydron-1r-2r.webp</image:loc>
+      <image:title>Polyhydron Radial Piston Pump Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/proportional-valves-vs-servo-valves-industrial-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/proportional-valve.png</image:loc>
+      <image:title>Proportional vs Servo Valves Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/wood-panel-mdf-press-line-maintenance-checklist</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/continuous-line-machinery.webp</image:loc>
+      <image:title>MDF Press Line Maintenance Checklist | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/huade-a10vso.webp</image:loc>
+      <image:title>Rexroth A10VSO vs Huade HD-A10VSO Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/hydraulic-press-cylinder-tonnage-calculation-seal-maintenance</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/multi-opening-hot-press.webp</image:loc>
+      <image:title>Hydraulic Cylinder Tonnage &amp; Seal Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/short-cycle-laminate-press-troubleshooting-melamine-cushion-pads</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/cushion-pad-detail.webp</image:loc>
+      <image:title>Short Cycle Press Melamine Defect Guide | Ambica</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.ambicaengineers.in/blogs/directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ambicaengineers.in/images/products/nachi-ss-g01-solenoid.webp</image:loc>
+      <image:title>Solenoid Valve Troubleshooting Guide | Ambica</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -75,6 +75,16 @@ async function runPrerender() {
       `<link rel="canonical" href="${canonicalUrl}" />`
     );
 
+    // Replace Hreflang Links
+    pageHtml = pageHtml.replace(
+      /<link\s+rel=["']alternate["']\s+hreflang=["']en-IN["']\s+href=["'][\s\S]*?["']\s*\/?>/i,
+      `<link rel="alternate" hreflang="en-IN" href="${canonicalUrl}" />`
+    );
+    pageHtml = pageHtml.replace(
+      /<link\s+rel=["']alternate["']\s+hreflang=["']x-default["']\s+href=["'][\s\S]*?["']\s*\/?>/i,
+      `<link rel="alternate" hreflang="x-default" href="${canonicalUrl}" />`
+    );
+
     // Replace Robots Meta
     pageHtml = pageHtml.replace(
       /<meta\s+name=["']robots["']\s+content=["'][\s\S]*?["']\s*\/?>/i,

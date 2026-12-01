@@ -74,6 +74,18 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       document.head.appendChild(canonicalLink);
     }
     canonicalLink.setAttribute('href', fullCanonicalUrl);
+
+    // Hreflang regional targeting tags (India & International)
+    ['en-IN', 'x-default'].forEach((lang) => {
+      let hreflangLink = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
+      if (!hreflangLink) {
+        hreflangLink = document.createElement('link');
+        hreflangLink.setAttribute('rel', 'alternate');
+        hreflangLink.setAttribute('hreflang', lang);
+        document.head.appendChild(hreflangLink);
+      }
+      hreflangLink.setAttribute('href', fullCanonicalUrl);
+    });
   }, [title, description, fullCanonicalUrl, fullImageUrl, type, noindex]);
 
   // Return null so that no duplicate <title>, <meta>, or <link> tags are rendered inside <div id="root">

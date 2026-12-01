@@ -1,16 +1,18 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
-import { Package, Search, SlidersHorizontal } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { Package, Search, SlidersHorizontal, ArrowRight } from 'lucide-react';
 import { Product, ProductCategory, BrandId } from '../../domain/entities/Product';
 import { productRepository } from '../../infrastructure/repositories/ProductRepositoryImpl';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { ParametricFilter } from '../components/catalog/ParametricFilter';
 import { SEOHead } from '../components/common/SEOHead';
+import { BreadcrumbSchema, ItemListSchema } from '../components/common/StructuredData';
 import { productsData } from '../../infrastructure/data/products.data';
+import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const ProductsPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery, setSearchQuery] = useState(() => searchParams.get('q') || '');
   const [selectedCategory, setSelectedCategory] = useState<ProductCategory | undefined>(
     (searchParams.get('category') as ProductCategory) || undefined
   );
@@ -22,8 +24,10 @@ export const ProductsPage: React.FC = () => {
   useEffect(() => {
     const cat = searchParams.get('category') as ProductCategory;
     const brand = searchParams.get('brand') as BrandId;
+    const q = searchParams.get('q');
     if (cat) setSelectedCategory(cat);
     if (brand) setSelectedBrand(brand);
+    if (q !== null) setSearchQuery(q);
   }, [searchParams]);
 
   const handleCategoryChange = (cat?: ProductCategory) => {
@@ -81,12 +85,26 @@ export const ProductsPage: React.FC = () => {
     });
   }, [allProducts, selectedCategory, selectedBrand, searchQuery]);
 
+  const productsSeo = seoConfig.staticPages['/products'];
+
   return (
     <div className="space-y-12 pb-20">
       <SEOHead 
-        title="Hydraulic Products & Spares | Ambica Engineers"
-        description="Catalog of Rexroth, Polyhydron, Nachi, Huade hydraulic pumps, valves, cylinders, industrial lubricants, and European cushion pads. In-stock spares."
+        title={productsSeo.title}
+        description={productsSeo.description}
         canonicalPath="/products"
+      />
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', path: '/' },
+          { name: 'Products Catalog', path: '/products' },
+        ]}
+      />
+      <ItemListSchema
+        title={productsSeo.title}
+        description={productsSeo.description}
+        path="/products"
+        products={allProducts}
       />
       {/* Header Banner */}
       <section className="relative bg-[#0A0F1D] text-white border-b border-slate-800 pt-32 pb-16 lg:pt-36 lg:pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
@@ -107,6 +125,18 @@ export const ProductsPage: React.FC = () => {
           <p className="text-sm text-slate-300 max-w-2xl leading-relaxed">
             Search genuine axial and radial piston pumps, bent-axis hydraulic motors, directional valves, European cushion pads, and continuous board machinery.
           </p>
+          <div className="flex flex-wrap gap-2 pt-3">
+            {seoConfig.categories.map((cat) => (
+              <Link
+                key={cat.id}
+                to={cat.path}
+                className="inline-flex items-center gap-1.5 text-xs font-mono bg-white/10 hover:bg-[#EF7D01] text-white px-3 py-1.5 rounded-lg border border-white/15 transition-colors"
+              >
+                {cat.name}
+                <ArrowRight className="w-3 h-3" />
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -3,18 +3,28 @@ import { Link } from 'react-router-dom';
 import { ShieldCheck, ArrowRight, CheckCircle2, Globe2, Sparkles, Building2 } from 'lucide-react';
 import { brandsData } from '../../infrastructure/data/brands.data';
 import { SEOHead } from '../components/common/SEOHead';
+import { BreadcrumbSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { homeFAQs } from '../../infrastructure/data/faq.data';
 import { Button } from '../components/ui/Button';
+import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const BrandsPage: React.FC = () => {
+  const brandsSeo = seoConfig.staticPages['/brands'];
+
   return (
     <div className="space-y-16 pb-24 bg-[#F8FAFC]">
       <SEOHead 
-        title="Hydraulic Brand Partners & Stockist | Ambica Engineers"
-        description="Genuine hydraulic brands stocked by Ambica Engineers: Bosch Rexroth, Polyhydron, Nachi, Huade, Voith, and Veljan with rapid nationwide dispatch in India."
+        title={brandsSeo.title}
+        description={brandsSeo.description}
         canonicalPath="/brands"
         image="https://www.ambicaengineers.in/images/og-image.jpg"
+      />
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', path: '/' },
+          { name: 'Brands', path: '/brands' },
+        ]}
       />
 
       {/* Hero Header */}

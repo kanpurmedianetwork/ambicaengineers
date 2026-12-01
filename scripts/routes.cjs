@@ -1,7 +1,8 @@
 const fs = require('fs');
 const path = require('path');
+const seoConfig = require('../src/infrastructure/data/seoConfig.json');
 
-const domain = 'https://www.ambicaengineers.in';
+const domain = seoConfig.domain || 'https://www.ambicaengineers.in';
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -40,72 +41,72 @@ function sanitizeDescription(desc) {
 const staticRoutes = [
   {
     path: '/',
-    title: 'Ambica Engineers | Hydraulic Components & Spares',
-    description: 'Ambica Engineers & Lubricants: Supplier of hydraulic pumps, valves, motors, European cushion pads, and wood panel machinery since 1982. Fast dispatch.',
+    title: sanitizeTitle(seoConfig.staticPages['/'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '1.0',
     changefreq: 'weekly',
   },
   {
     path: '/about-us',
-    title: 'About Us | Ambica Engineers & Lubricants',
-    description: 'Ambica Engineers & Lubricants: Founded 1982. Trusted supplier of Rexroth, Polyhydron, Nachi hydraulics and European wood panel machinery across India.',
+    title: sanitizeTitle(seoConfig.staticPages['/about-us'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/about-us'].description),
     image: `${domain}/images/about/team-facility.webp`,
     priority: '0.8',
     changefreq: 'monthly',
   },
   {
     path: '/products',
-    title: 'Hydraulic Products & Spares | Ambica Engineers',
-    description: 'Catalog of Rexroth, Polyhydron, Nachi, Huade hydraulic pumps, valves, cylinders, industrial lubricants, and European cushion pads. In-stock spares.',
+    title: sanitizeTitle(seoConfig.staticPages['/products'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/products'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '0.9',
     changefreq: 'weekly',
   },
   {
     path: '/brands',
-    title: 'Hydraulic Brand Partners & Stockist | Ambica',
-    description: 'Genuine hydraulic brands stocked by Ambica Engineers: Bosch Rexroth, Polyhydron, Nachi, Huade, Voith, and Veljan with rapid nationwide dispatch in India.',
+    title: sanitizeTitle(seoConfig.staticPages['/brands'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/brands'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '0.9',
     changefreq: 'weekly',
   },
   {
     path: '/solutions/wood-panel',
-    title: 'Wood Panel & MDF Solutions | Ambica Engineers',
-    description: 'European silicone cushion pads, hot press spare parts, and continuous production machinery for MDF, particle board, and laminate plants.',
+    title: sanitizeTitle(seoConfig.staticPages['/solutions/wood-panel'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/solutions/wood-panel'].description),
     image: `${domain}/images/products/cushion-pad-silicon-copper.webp`,
     priority: '0.9',
     changefreq: 'monthly',
   },
   {
     path: '/events',
-    title: 'Events & Industrial Expos | Ambica Engineers',
-    description: 'Explore Ambica Engineers & Lubricants Ltd trade fairs, industry exhibitions, and summit participations across South Asia.',
+    title: sanitizeTitle(seoConfig.staticPages['/events'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/events'].description),
     image: `${domain}/images/events/indiawood_2026_01.webp`,
     priority: '0.7',
     changefreq: 'monthly',
   },
   {
     path: '/blogs',
-    title: 'Technical Blogs & Hydraulic Guides | Ambica',
-    description: 'Technical knowledge hub for hydraulic axial piston pumps, hot press cushion pads, proportional valves, and wood panel plant maintenance guides.',
+    title: sanitizeTitle(seoConfig.staticPages['/blogs'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/blogs'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '0.9',
     changefreq: 'weekly',
   },
   {
     path: '/contact',
-    title: 'Contact Us | Ambica Engineers & Lubricants',
-    description: 'Get in touch with Ambica Engineers & Lubricants Ltd. Request quotation, technical assistance, or branch office directions.',
+    title: sanitizeTitle(seoConfig.staticPages['/contact'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/contact'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '0.8',
     changefreq: 'monthly',
   },
   {
     path: '/privacy-policy',
-    title: 'Privacy Policy | Ambica Engineers & Lubricants',
-    description: 'Privacy policy, terms of service, and corporate governance for Ambica Engineers & Lubricants Ltd.',
+    title: sanitizeTitle(seoConfig.staticPages['/privacy-policy'].title),
+    description: sanitizeDescription(seoConfig.staticPages['/privacy-policy'].description),
     image: `${domain}/images/og-image.jpg`,
     priority: '0.3',
     changefreq: 'yearly',
@@ -120,6 +121,16 @@ const staticRoutes = [
     is404: true,
   },
 ];
+
+// 1b. Dedicated Indexable Category Landing Pages
+const categoryRoutes = (seoConfig.categories || []).map((cat) => ({
+  path: cat.path,
+  title: sanitizeTitle(cat.title),
+  description: sanitizeDescription(cat.description),
+  image: cat.image.startsWith('http') ? cat.image : `${domain}${cat.image}`,
+  priority: cat.priority || '0.9',
+  changefreq: cat.changefreq || 'weekly',
+}));
 
 // 2. Brand Pages
 const brandSeoMap = {
@@ -200,25 +211,38 @@ productBlocks.slice(1).forEach((block) => {
     const rawImg = imageMatch ? (imageMatch[1].startsWith('http') ? imageMatch[1] : `${domain}${imageMatch[1]}`) : `${domain}/images/og-image.jpg`;
     const img = rawImg.toLowerCase().endsWith('.svg') ? `${domain}/images/og-image.jpg` : rawImg;
 
+    const seoOverride = seoConfig.products && seoConfig.products[slug];
+
     // Title <= 60 chars (checking escaped length)
-    let title = `${name} | Ambica Engineers`;
-    if (escapeHtml(title).length > 60) {
-      const compactTitle = `${brand} ${series || name} | Ambica Engineers`;
-      title = escapeHtml(compactTitle).length <= 60 ? compactTitle : title;
+    let title;
+    if (seoOverride && seoOverride.title) {
+      title = sanitizeTitle(seoOverride.title);
+    } else {
+      title = `${name} | Ambica Engineers`;
+      if (escapeHtml(title).length > 60) {
+        const compactTitle = `${brand} ${series || name} | Ambica Engineers`;
+        title = escapeHtml(compactTitle).length <= 60 ? compactTitle : title;
+      }
+      title = sanitizeTitle(title);
     }
-    title = sanitizeTitle(title);
 
     // Description <= 155 chars
-    let desc = shortDesc
-      ? `${shortDesc} In stock at Ambica Engineers with immediate dispatch.`
-      : `${name} (${series}) from ${brand}. Genuine industrial supply with technical support across India.`;
-    desc = sanitizeDescription(desc);
+    let desc;
+    if (seoOverride && seoOverride.description) {
+      desc = sanitizeDescription(seoOverride.description);
+    } else {
+      desc = shortDesc
+        ? `${shortDesc} In stock at Ambica Engineers with immediate dispatch.`
+        : `${name} (${series}) from ${brand}. Genuine industrial supply with technical support across India.`;
+      desc = sanitizeDescription(desc);
+    }
 
     productRoutes.push({
       path: `/products/${slug}`,
       title: title,
       description: desc,
       image: img,
+      imageTitle: name,
       priority: '0.8',
       changefreq: 'weekly',
     });
@@ -255,7 +279,7 @@ blogBlocks.slice(1).forEach((block) => {
   }
 });
 
-const allRoutes = [...staticRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
+const allRoutes = [...staticRoutes, ...categoryRoutes, ...brandRoutes, ...productRoutes, ...blogRoutes];
 
 function getCanonicalRoutes() {
   return allRoutes.filter((r) => !r.is404);
@@ -266,6 +290,7 @@ module.exports = {
   allRoutes,
   getCanonicalRoutes,
   staticRoutes,
+  categoryRoutes,
   brandRoutes,
   productRoutes,
   blogRoutes,

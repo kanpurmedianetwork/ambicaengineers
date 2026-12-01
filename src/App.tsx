@@ -19,6 +19,7 @@ import { BlogListPage } from './presentation/pages/BlogListPage';
 import { BlogPostPage } from './presentation/pages/BlogPostPage';
 import { ContactPage } from './presentation/pages/ContactPage';
 import { PrivacyPolicyPage } from './presentation/pages/PrivacyPolicyPage';
+import { CategoryLandingPage } from './presentation/pages/CategoryLandingPage';
 import { NotFoundPage } from './presentation/pages/NotFoundPage';
 
 export const AppRoutes: React.FC = () => {
@@ -28,6 +29,11 @@ export const AppRoutes: React.FC = () => {
       <Route path="/about-us" element={<AboutPage />} />
       <Route path="/about" element={<Navigate to="/about-us" replace />} />
       <Route path="/products" element={<ProductsPage />} />
+      <Route path="/hydraulic-pumps" element={<CategoryLandingPage categoryId="hydraulic-pumps" />} />
+      <Route path="/hydraulic-motors" element={<CategoryLandingPage categoryId="hydraulic-motors" />} />
+      <Route path="/hydraulic-valves" element={<CategoryLandingPage categoryId="hydraulic-valves" />} />
+      <Route path="/cushion-pads" element={<CategoryLandingPage categoryId="cushion-pads" />} />
+      <Route path="/lubrication-systems" element={<CategoryLandingPage categoryId="lubrication-systems" />} />
       <Route path="/products/:slug" element={<ProductDetailPage />} />
       <Route path="/product-page/:slug" element={<ProductDetailPage />} />
       <Route path="/items/:slug" element={<ProductDetailPage />} />

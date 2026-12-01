@@ -167,17 +167,42 @@ const deepGrepChecks = [
   {
     path: '/',
     file: 'dist/index.html',
-    terms: ['Frequently Asked Questions', 'FAQPage', 'Bosch Rexroth', 'Polyhydron'],
+    terms: ['Frequently Asked Questions', 'FAQPage', 'Organization', 'SearchAction', 'Bosch Rexroth', 'Polyhydron', 'hreflang="en-IN"'],
+  },
+  {
+    path: '/hydraulic-pumps',
+    file: 'dist/hydraulic-pumps/index.html',
+    terms: ['INDUSTRIAL HYDRAULIC PUMPS SUPPLIER', 'CollectionPage', 'ItemList', 'FAQPage'],
+  },
+  {
+    path: '/cushion-pads',
+    file: 'dist/cushion-pads/index.html',
+    terms: ['EUROPEAN SILICONE &amp; COPPER CUSHION PADS', 'CollectionPage', 'FAQPage'],
+  },
+  {
+    path: '/hydraulic-valves',
+    file: 'dist/hydraulic-valves/index.html',
+    terms: ['SOLENOID, MODULAR &amp; PROPORTIONAL VALVES', 'CollectionPage', 'FAQPage'],
+  },
+  {
+    path: '/hydraulic-motors',
+    file: 'dist/hydraulic-motors/index.html',
+    terms: ['BENT-AXIS &amp; PLUG-IN HYDRAULIC MOTORS', 'CollectionPage', 'FAQPage'],
+  },
+  {
+    path: '/lubrication-systems',
+    file: 'dist/lubrication-systems/index.html',
+    terms: ['HYDRAULIC OILS &amp; MOBILE FILTRATION UNITS', 'CollectionPage', 'FAQPage'],
   },
   {
     path: '/brands/rexroth',
     file: 'dist/brands/rexroth/index.html',
-    terms: ['Bosch Rexroth', 'Certified Sourcing Partner', 'A10VSO', 'Germany', 'FAQPage', 'Bosch Rexroth Frequently Asked Questions'],
+    terms: ['Bosch Rexroth', 'Certified Sourcing Partner', 'A10VSO', 'Germany', 'FAQPage', 'CollectionPage', 'Bosch Rexroth Frequently Asked Questions'],
   },
   {
     path: '/products/cushion-pad-silicon-copper',
     file: 'dist/products/cushion-pad-silicon-copper/index.html',
-    terms: ['Cushion Pad', 'Silicone', 'Copper', 'Short Cycle Hot Press', 'FAQPage', 'European Cushion Pads Technical FAQ'],
+    terms: ['Silicon &amp; Copper Cushion Pad', 'Product', 'InStock', 'Short Cycle Hot Press', 'FAQPage', 'European Cushion Pads Technical FAQ'],
   },
   {
     path: '/solutions/wood-panel',

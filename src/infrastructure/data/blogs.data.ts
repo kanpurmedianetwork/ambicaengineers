@@ -29,7 +29,7 @@ export const blogsData: BlogPost[] = [
     relatedProductSlugs: [
       'bosch-rexroth-a10vso-axial-piston-pump',
       'bosch-rexroth-a4vso-heavy-duty-pump',
-      'huade-hd-a10vso-variable-pump',
+      'huade-hd-a2f-fixed-displacement-pump',
       'huade-ycy-axial-piston-pump'
     ],
     sections: [
@@ -452,7 +452,7 @@ export const blogsData: BlogPost[] = [
     ],
     relatedProductSlugs: [
       'bosch-rexroth-a10vso-axial-piston-pump',
-      'huade-hd-a10vso-variable-pump',
+      'huade-hd-a2f-fixed-displacement-pump',
       'huade-ycy-axial-piston-pump',
       'bosch-rexroth-a4vso-heavy-duty-pump'
     ],

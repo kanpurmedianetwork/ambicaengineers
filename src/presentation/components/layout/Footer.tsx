@@ -78,32 +78,32 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <Link to="/products?category=hydraulic-pumps" className="hover:text-white transition-colors">
-                  Axial Piston Pumps
+                <Link to="/hydraulic-pumps" className="hover:text-white transition-colors">
+                  Axial &amp; Radial Piston Pumps
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=hydraulic-pumps" className="hover:text-white transition-colors">
-                  Radial Piston Pumps
+                <Link to="/products/polyhydron-1r-2r-radial-piston-pump" className="hover:text-white transition-colors">
+                  Polyhydron 1R / 2R Pumps
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=hydraulic-motors" className="hover:text-white transition-colors">
+                <Link to="/hydraulic-motors" className="hover:text-white transition-colors">
                   Bent Axis Hydraulic Motors
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=hydraulic-valves" className="hover:text-white transition-colors">
+                <Link to="/hydraulic-valves" className="hover:text-white transition-colors">
                   Directional Solenoid Valves
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=hydraulic-valves" className="hover:text-white transition-colors">
+                <Link to="/products/modular-sandwich-valves-cetop" className="hover:text-white transition-colors">
                   Modular Stack Valves
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=hydraulic-valves" className="hover:text-white transition-colors">
+                <Link to="/products/proportional-servo-directional-valve" className="hover:text-white transition-colors">
                   Proportional &amp; Servo Valves
                 </Link>
               </li>
@@ -117,7 +117,7 @@ export const Footer: React.FC = () => {
             </h3>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <Link to="/products?category=cushion-pads" className="hover:text-white transition-colors">
+                <Link to="/cushion-pads" className="hover:text-white transition-colors">
                   European Cushion Pads
                 </Link>
               </li>
@@ -127,22 +127,22 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/solutions/wood-panel" className="hover:text-white transition-colors">
+                <Link to="/products/multi-opening-hot-press-system" className="hover:text-white transition-colors">
                   Multi-Opening Hot Presses
                 </Link>
               </li>
               <li>
-                <Link to="/solutions/wood-panel" className="hover:text-white transition-colors">
+                <Link to="/products/rotary-airlock-valve-wood" className="hover:text-white transition-colors">
                   Rotary Airlock Feeders
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=lubrication-systems" className="hover:text-white transition-colors">
-                  Brenntag Hydraulic Oils
+                <Link to="/lubrication-systems" className="hover:text-white transition-colors">
+                  Hydraulic Oils &amp; Filtration
                 </Link>
               </li>
               <li>
-                <Link to="/products?category=lubrication-systems" className="hover:text-white transition-colors">
+                <Link to="/products/mobile-hydraulic-oil-filtration-unit" className="hover:text-white transition-colors">
                   Oil Filtration Units
                 </Link>
               </li>

@@ -26,8 +26,11 @@ import { companyData } from '../../infrastructure/data/company.data';
 import { useRFQ } from '../context/RFQContext';
 import { ClientMarquee } from '../components/home/ClientMarquee';
 import { SEOHead } from '../components/common/SEOHead';
+import { OrganizationSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { homeFAQs } from '../../infrastructure/data/faq.data';
+import { blogsData } from '../../infrastructure/data/blogs.data';
+import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const HomePage: React.FC = () => {
   const { addItem, isInRFQ, openDrawer } = useRFQ();
@@ -91,9 +94,12 @@ export const HomePage: React.FC = () => {
   const matchingHeroProduct = productsData.find(p => p.id === currentHeroItem.id) || productsData[0];
   const isHeroInCart = isInRFQ(matchingHeroProduct.id);
 
+  const homeSeo = seoConfig.staticPages['/'];
+
   return (
     <div className="space-y-20 pb-24 bg-[#F8FAFC]">
-      <SEOHead canonicalPath="/" />
+      <SEOHead title={homeSeo.title} description={homeSeo.description} canonicalPath="/" />
+      <OrganizationSchema />
       {/* High-Contrast Executive Navy Hero Banner with Engineering Video */}
       <section className="relative bg-[#0A0F1D] text-white pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden border-b border-slate-800">
         {/* Cinematic Background Engineering Video (Desktop only, lazy progressive enhancement) */}
@@ -707,6 +713,68 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Technical Engineering Guides & Category Hubs (SEO Topic Cluster Authority) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 pb-4">
+          <div>
+            <div className="text-xs font-mono font-semibold text-[#EF7D01] uppercase tracking-widest">
+              Engineering Knowledge Hub &amp; Sizing Guides
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 uppercase font-display mt-1">
+              Technical Guides, Interchange &amp; Diagnostics
+            </h2>
+          </div>
+          <Link to="/blogs" className="text-xs font-mono font-bold text-[#EF7D01] hover:underline inline-flex items-center gap-1">
+            Explore All 9 Technical Guides <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* Dedicated Category Quick Links */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          {seoConfig.categories.map((cat) => (
+            <Link
+              key={cat.id}
+              to={cat.path}
+              className="bg-white border border-slate-200/90 hover:border-[#EF7D01] rounded-2xl p-4 shadow-xs hover:shadow-md transition-all flex items-center justify-between gap-2 group"
+            >
+              <div>
+                <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase">Category Hub</div>
+                <div className="text-xs font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors mt-0.5">
+                  {cat.name}
+                </div>
+              </div>
+              <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#EF7D01] shrink-0" />
+            </Link>
+          ))}
+        </div>
+
+        {/* Featured Technical Guides */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {blogsData.slice(0, 3).map((post) => (
+            <Link
+              key={post.id}
+              to={`/blogs/${post.slug}`}
+              className="bg-white border border-slate-200/90 rounded-2xl p-6 shadow-xs hover:border-[#EF7D01] hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
+            >
+              <div className="space-y-2">
+                <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase tracking-wider">
+                  {post.category} • {post.readTime}
+                </div>
+                <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors leading-snug">
+                  {post.title}
+                </h3>
+                <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                  {post.summary}
+                </p>
+              </div>
+              <span className="text-xs font-mono font-bold text-[#EF7D01] inline-flex items-center gap-1">
+                Read Technical Guide <ArrowRight className="w-3.5 h-3.5" />
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 

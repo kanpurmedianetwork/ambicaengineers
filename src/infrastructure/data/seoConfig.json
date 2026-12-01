@@ -1,0 +1,216 @@
+{
+  "domain": "https://www.ambicaengineers.in",
+  "staticPages": {
+    "/": {
+      "title": "Hydraulic Pumps, Valves & Cushion Pads India | Ambica",
+      "description": "Stockist of Rexroth, Polyhydron, Nachi and Huade hydraulic pumps, valves, motors and European cushion pads since 1982. Fast dispatch across India."
+    },
+    "/about-us": {
+      "title": "About Ambica Engineers | Hydraulic Supplier Since 1982",
+      "description": "Ambica Engineers & Lubricants: Founded 1982. Trusted supplier of Rexroth, Polyhydron, Nachi hydraulics and European wood panel machinery across India."
+    },
+    "/products": {
+      "title": "Hydraulic Pumps, Valves & Spares Catalog | Ambica",
+      "description": "Industrial catalog of Rexroth, Polyhydron, Nachi, Huade hydraulic pumps, valves, motors, lubricants and European cushion pads with fast dispatch."
+    },
+    "/brands": {
+      "title": "Rexroth, Polyhydron, Nachi & Huade Stockist | Ambica",
+      "description": "Genuine hydraulic brands stocked by Ambica Engineers: Bosch Rexroth, Polyhydron, Nachi, Huade, Voith and Veljan with rapid nationwide dispatch in India."
+    },
+    "/solutions/wood-panel": {
+      "title": "Wood Panel & MDF Press Spares India | Ambica",
+      "description": "European silicone cushion pads, hot press spare parts and continuous production machinery for MDF, particle board and laminate plants across India."
+    },
+    "/events": {
+      "title": "Exhibitions & Industrial Expos | Ambica Engineers",
+      "description": "Explore Ambica Engineers & Lubricants Ltd trade fairs, IndiaWood, DelhiWood and Matecia exhibition showcases across India."
+    },
+    "/blogs": {
+      "title": "Technical Guides & Hydraulic Engineering Blogs | Ambica",
+      "description": "Engineering guides on axial piston pumps, Rexroth vs Huade interchange, hot press cushion pads, solenoid valves and cylinder tonnage formulas."
+    },
+    "/contact": {
+      "title": "Contact Ambica Engineers | Noida HQ & Hydraulic RFQ",
+      "description": "Get in touch with Ambica Engineers & Lubricants Ltd in Noida Sector 136 for hydraulic pump quotations, breakdown dispatch and technical sizing."
+    },
+    "/privacy-policy": {
+      "title": "Privacy Policy & DPDP Compliance | Ambica Engineers",
+      "description": "Privacy policy, DPDP Act compliance notice and corporate governance for Ambica Engineers & Lubricants Ltd."
+    }
+  },
+  "categories": [
+    {
+      "id": "hydraulic-pumps",
+      "path": "/hydraulic-pumps",
+      "name": "Hydraulic Pumps",
+      "h1": "INDUSTRIAL HYDRAULIC PUMPS SUPPLIER",
+      "title": "Hydraulic Pumps Supplier India | Axial & Radial | Ambica",
+      "description": "Ex-stock Bosch Rexroth A10VSO/A4VSO, Polyhydron 1R/2R, Huade YCY, Nachi PVS, Voith gear and Veljan vane hydraulic pumps with fast dispatch in India.",
+      "image": "/images/products/rexroth-a10vso.webp",
+      "priority": "0.9",
+      "changefreq": "weekly"
+    },
+    {
+      "id": "hydraulic-motors",
+      "path": "/hydraulic-motors",
+      "name": "Hydraulic Motors",
+      "h1": "BENT-AXIS & PLUG-IN HYDRAULIC MOTORS",
+      "title": "Bent-Axis & Plug-In Hydraulic Motors India | Ambica",
+      "description": "High-torque Bosch Rexroth A6VM/A2FE and Huade HD-A2FM bent-axis fixed and variable displacement hydraulic motors ready for industrial dispatch.",
+      "image": "/images/products/hydraulic-motor-fixed.png",
+      "priority": "0.8",
+      "changefreq": "weekly"
+    },
+    {
+      "id": "hydraulic-valves",
+      "path": "/hydraulic-valves",
+      "name": "Hydraulic Valves",
+      "h1": "SOLENOID, MODULAR & PROPORTIONAL VALVES",
+      "title": "Hydraulic Solenoid & Proportional Valves India | Ambica",
+      "description": "Genuine Nachi wet-pin solenoid valves (SS-G01, SA-G03), Polyhydron CETOP modular stack valves and Rexroth proportional servo valves in stock.",
+      "image": "/images/products/nachi-ss-g01-solenoid.webp",
+      "priority": "0.9",
+      "changefreq": "weekly"
+    },
+    {
+      "id": "cushion-pads",
+      "path": "/cushion-pads",
+      "name": "Hot Press Cushion Pads",
+      "h1": "EUROPEAN SILICONE & COPPER CUSHION PADS",
+      "title": "Hot Press Silicone Copper Cushion Pads India | Ambica",
+      "description": "European silicone and twilled copper cushion pads for short-cycle laminate, MDF and particle board hot presses. Custom sizes dispatched across India.",
+      "image": "/images/products/cushion-pad-silicon-copper.webp",
+      "priority": "0.9",
+      "changefreq": "weekly"
+    },
+    {
+      "id": "lubrication-systems",
+      "path": "/lubrication-systems",
+      "name": "Hydraulic Oils & Filtration",
+      "h1": "HYDRAULIC OILS & MOBILE FILTRATION UNITS",
+      "title": "Hydraulic Oil VG 46/68 & Filtration Units India | Ambica",
+      "description": "Brenntag anti-wear ISO VG 46/68 hydraulic oils and Ambica CleanLube Pro offline mobile kidney-loop oil filtration carts for industrial machinery.",
+      "image": "/images/products/gear-pump-mechanics.jpeg",
+      "priority": "0.8",
+      "changefreq": "weekly"
+    }
+  ],
+  "products": {
+    "cushion-pad-silicon-copper": {
+      "title": "Silicon & Copper Cushion Pad for Hot Press | Ambica",
+      "description": "European silicone and twilled copper cushion pads for short-cycle laminate and MDF hot presses up to 280 C. Ex-stock custom sizes across India."
+    },
+    "continuous-production-processing-line": {
+      "title": "Continuous MDF & Particle Board Line India | Ambica",
+      "description": "Turnkey continuous production and mat-forming processing lines up to 600 m3/day for MDF, HDHMR and particle board plants. Engineered by Ambica."
+    },
+    "multi-opening-hot-press-system": {
+      "title": "Multi-Opening Hydraulic Hot Press System | Ambica",
+      "description": "1500 to 5000 Ton synchronous multi-opening hydraulic hot press systems up to 20 daylights for MDF, particle board and plywood plants in India."
+    },
+    "rotary-airlock-valve-wood": {
+      "title": "Rotary Airlock Feeder Valve Wood Panel | Ambica",
+      "description": "Heavy-duty rotary airlock feeder valves for pneumatic wood fiber, sawdust and resin chip transport in MDF and particle board plants."
+    },
+    "stainless-steel-textured-press-plates": {
+      "title": "Stainless Steel Textured Press Plates | Ambica",
+      "description": "Precision AISI 430 and 304 hardened stainless steel glossy, matte and suede textured press plates for short-cycle lamination hot presses."
+    },
+    "platen-thermal-insulation-boards": {
+      "title": "Hot Press Platen Thermal Insulation Board | Ambica",
+      "description": "Asbestos-free compressed high-density thermal insulation sheets rated up to 350 C and 80 MPa for multi-opening and short-cycle hot presses."
+    },
+    "bosch-rexroth-a10vso-axial-piston-pump": {
+      "title": "Bosch Rexroth A10VSO Axial Piston Pump | Ambica",
+      "description": "Genuine Bosch Rexroth A10VSO Series 31/32 variable axial piston pump (18-140 cc, 350 bar) with DR/DFR1 control. Ready stock in India."
+    },
+    "bosch-rexroth-a4vso-heavy-duty-pump": {
+      "title": "Bosch Rexroth A4VSO Piston Pump 400 Bar | Ambica",
+      "description": "Heavy-duty Bosch Rexroth A4VSO axial piston pump (40-1000 cc, 400 bar peak) for high-tonnage hydraulic presses and rolling mills in India."
+    },
+    "bosch-rexroth-a7vo-bent-axis-pump": {
+      "title": "Bosch Rexroth A7VO Bent-Axis Piston Pump | Ambica",
+      "description": "Bosch Rexroth A7VO bent-axis variable displacement piston pump up to 400 bar with high volumetric efficiency. Ready dispatch from Ambica."
+    },
+    "huade-hd-a8v-variable-double-pump": {
+      "title": "Huade HD-A8V Variable Double Piston Pump | Ambica",
+      "description": "Huade HD-A8V bent-axis variable double axial piston pump with total power summation control up to 400 bar. Genuine stockist in India."
+    },
+    "huade-hd-a2f-fixed-displacement-pump": {
+      "title": "Huade HD-A2F Fixed Piston Pump 400 Bar | Ambica",
+      "description": "Huade HD-A2F fixed displacement bent-axis axial piston pump rated up to 400 bar for industrial power packs and heavy presses."
+    },
+    "huade-ycy-axial-piston-pump": {
+      "title": "Huade YCY Variable Axial Piston Pump | Ambica",
+      "description": "Huade YCY14-1B pressure-compensated variable axial piston pump (10-250 cc, 315/400 bar) for hydraulic presses and forging machines in India."
+    },
+    "polyhydron-1r-2r-radial-piston-pump": {
+      "title": "Polyhydron 1R & 2R Radial Piston Pump | Ambica",
+      "description": "Polyhydron 1R, 2R and 11RC valve-controlled radial piston pumps up to 400 bar for continuous press clamping. Authorized stockist in India."
+    },
+    "nachi-pvs-series-variable-piston-pump": {
+      "title": "Nachi PVS Variable Piston Pump India | Ambica",
+      "description": "Ultra-quiet Nachi PVS variable volume axial piston pump with semi-cylindrical swashplate for machine tools and industrial power packs."
+    },
+    "voith-ipv-internal-gear-pump": {
+      "title": "Voith IPV High-Pressure Gear Pump India | Ambica",
+      "description": "German Voith IPV high-pressure internal gear pump (<65 dBA, 330 bar) with ultra-low flow pulsation for servo VFD press drives."
+    },
+    "voith-iph-high-pressure-internal-gear-pump": {
+      "title": "Voith IPH High-Pressure Internal Gear Pump | Ambica",
+      "description": "Voith IPH extreme-duty multi-stage internal gear hydraulic pump up to 345 bar continuous operation for forging and plastic machinery."
+    },
+    "veljan-t6c-single-vane-pump": {
+      "title": "Veljan T6C High-Pressure Vane Pump India | Ambica",
+      "description": "Veljan Denison T6C / T6D pin-vane hydraulic pumps up to 275 bar with replaceable cartridge kits. Ex-stock supply across India."
+    },
+    "veljan-t7b-industrial-vane-pump": {
+      "title": "Veljan T7B Heavy-Duty Vane Pump India | Ambica",
+      "description": "Veljan T7B / T7D double-lip high-pressure vane pumps up to 320 bar for steel mills, die casting and hydraulic press circuits."
+    },
+    "nachi-pzs-series-variable-piston-pump": {
+      "title": "Nachi PZS Load-Sensing Piston Pump | Ambica",
+      "description": "Nachi PZS high-pressure load-sensing variable piston pump (280 bar) for energy-efficient multi-axis industrial hydraulic systems."
+    },
+    "huade-hd-a2fm-bent-axis-motor": {
+      "title": "Huade HD-A2FM Bent-Axis Hydraulic Motor | Ambica",
+      "description": "Huade HD-A2FM fixed displacement bent-axis axial piston hydraulic motor (up to 450 bar) for high starting torque industrial drives."
+    },
+    "huade-hd-a2fe-plug-in-motor": {
+      "title": "Huade HD-A2FE Plug-In Hydraulic Motor | Ambica",
+      "description": "Huade HD-A2FE compact cartridge plug-in bent-axis hydraulic motor for planetary gearbox integration and wood panel conveyors."
+    },
+    "bosch-rexroth-a6vm-variable-displacement-motor": {
+      "title": "Bosch Rexroth A6VM Bent-Axis Motor India | Ambica",
+      "description": "Bosch Rexroth A6VM variable displacement bent-axis hydraulic motor up to 450 bar with wide speed ratio for heavy industrial winches."
+    },
+    "bosch-rexroth-a2fe-plug-in-fixed-motor": {
+      "title": "Bosch Rexroth A2FE Plug-In Hydraulic Motor | Ambica",
+      "description": "Bosch Rexroth A2FE Series 61 recessed flange plug-in bent-axis hydraulic motor for compact planetary reducer and track drives."
+    },
+    "nachi-ss-g01-wet-solenoid-directional-valve": {
+      "title": "Nachi SS-G01 Wet Solenoid Valve CETOP 03 | Ambica",
+      "description": "Nachi SS-G01 wet-type solenoid directional control valve (CETOP 03 / NG6, 350 bar, 100 L/min) rated for 30M cycles. In stock India."
+    },
+    "nachi-sa-g03-wet-solenoid-directional-valve": {
+      "title": "Nachi SA-G03 Wet Solenoid Valve CETOP 05 | Ambica",
+      "description": "Nachi SA-G03 wet-armature directional control solenoid valve (CETOP 05 / NG10, 315 bar, 160 L/min) for high-flow hydraulic manifolds."
+    },
+    "modular-sandwich-valves-cetop": {
+      "title": "Polyhydron CETOP Modular Sandwich Valves | Ambica",
+      "description": "Polyhydron CETOP 03 and CETOP 05 modular stack check, pressure reducing, relief and throttle valves for compact hydraulic manifolds."
+    },
+    "proportional-servo-directional-valve": {
+      "title": "Rexroth Proportional & Servo Valve OBE | Ambica",
+      "description": "High-response Bosch Rexroth proportional directional control valves with integrated OBE electronics and LVDT feedback for press positioning."
+    },
+    "brenntag-industrial-hydraulic-oil-vg46-68": {
+      "title": "Brenntag Anti-Wear Hydraulic Oil VG 46/68 | Ambica",
+      "description": "High-viscosity-index Brenntag ISO VG 46 and VG 68 anti-wear hydraulic oil formulated for 350-bar axial piston pumps and hot presses."
+    },
+    "mobile-hydraulic-oil-filtration-unit": {
+      "title": "Mobile Hydraulic Oil Filtration Trolley | Ambica",
+      "description": "Ambica CleanLube Pro portable kidney-loop hydraulic oil filtration cart achieving NAS Class 5 / ISO 4406 14/12/9 cleanliness."
+    }
+  }
+}

@@ -5,21 +5,36 @@ import { Button } from '../components/ui/Button';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { productsData } from '../../infrastructure/data/products.data';
 import { SEOHead } from '../components/common/SEOHead';
+import { BreadcrumbSchema, ItemListSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { cushionPadFAQs } from '../../infrastructure/data/faq.data';
+import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const WoodPanelSolutionsPage: React.FC = () => {
   const woodProducts = productsData.filter(
     (p) => p.category === 'wood-panel-solutions' || p.category === 'cushion-pads'
   );
+  const wpSeo = seoConfig.staticPages['/solutions/wood-panel'];
 
   return (
     <div className="space-y-16 pb-24 bg-[#F8FAFC]">
       <SEOHead 
-        title="Wood Panel & MDF Solutions | Ambica Engineers"
-        description="European silicone cushion pads, hot press spare parts, and continuous production machinery for MDF, particle board, and laminate plants."
+        title={wpSeo.title}
+        description={wpSeo.description}
         canonicalPath="/solutions/wood-panel"
         image="/images/products/cushion-pad-silicon-copper.webp"
+      />
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', path: '/' },
+          { name: 'Wood Panel Solutions', path: '/solutions/wood-panel' },
+        ]}
+      />
+      <ItemListSchema
+        title={wpSeo.title}
+        description={wpSeo.description}
+        path="/solutions/wood-panel"
+        products={woodProducts}
       />
       {/* Header Banner */}
       <section className="relative bg-[#0A0F1D] text-white border-b border-slate-800 pt-32 pb-16 lg:pt-36 lg:pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">

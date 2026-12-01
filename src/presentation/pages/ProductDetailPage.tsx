@@ -9,6 +9,8 @@ import {
   Gauge, 
   Layers, 
   Send,
+  BookOpen,
+  ArrowRight,
 } from 'lucide-react';
 import { Product } from '../../domain/entities/Product';
 import { useRFQ } from '../context/RFQContext';
@@ -17,9 +19,12 @@ import { Badge } from '../components/ui/Badge';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { companyData } from '../../infrastructure/data/company.data';
 import { SEOHead } from '../components/common/SEOHead';
+import { ProductSchema, BreadcrumbSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { cushionPadFAQs, brandFAQs, homeFAQs } from '../../infrastructure/data/faq.data';
 import { productsData } from '../../infrastructure/data/products.data';
+import { blogsData } from '../../infrastructure/data/blogs.data';
+import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const ProductDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -112,20 +117,36 @@ export const ProductDetailPage: React.FC = () => {
     window.open(`https://wa.me/${companyData.contact.whatsappNumber}?text=${encodeURIComponent(text)}`, '_blank');
   };
 
+  const productSeoMap = seoConfig.products as Record<string, { title: string; description: string }>;
+  const seoMeta = productSeoMap[product.slug];
+  const seoTitle = seoMeta?.title || (`${product.name} | Ambica Engineers`.length <= 60
+    ? `${product.name} | Ambica Engineers`
+    : `${product.brand.toUpperCase()} ${product.series || product.name} | Ambica Engineers`).slice(0, 60);
+  const seoDescription = seoMeta?.description || (product.shortDescription
+    ? `${product.shortDescription} Genuine supply with immediate dispatch across India.`
+    : `${product.name} (${product.series}) from ${product.brand.toUpperCase()}. In stock at Ambica Engineers.`).slice(0, 155);
+
+  const matchingBlogs = blogsData.filter(
+    (b) => b.relatedProductSlugs && b.relatedProductSlugs.includes(product.slug)
+  );
+
   return (
     <div className="space-y-10 pb-24 bg-[#F8FAFC]">
-      {/* Dynamic SEO Head with <=60 char title and <=155 char description */}
+      {/* Dynamic SEO Head synced with SSG routes and Product JSON-LD */}
       <SEOHead 
-        title={(`${product.name} | Ambica Engineers`.length <= 60 
-          ? `${product.name} | Ambica Engineers` 
-          : `${product.brand.toUpperCase()} ${product.series || product.name} | Ambica Engineers`).slice(0, 60)}
-        description={(product.shortDescription 
-          ? `${product.shortDescription} Genuine supply with immediate dispatch across India.` 
-          : `${product.name} (${product.series}) from ${product.brand.toUpperCase()}. In stock at Ambica Engineers.`
-        ).slice(0, 155)}
+        title={seoTitle}
+        description={seoDescription}
         canonicalPath={`/products/${product.slug}`}
         image={product.imageUrl && !product.imageUrl.endsWith('.svg') ? (product.imageUrl.startsWith('http') ? product.imageUrl : `https://www.ambicaengineers.in${product.imageUrl}`) : 'https://www.ambicaengineers.in/images/og-image.jpg'}
         type="product"
+      />
+      <ProductSchema product={product} />
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', path: '/' },
+          { name: 'Products', path: '/products' },
+          { name: product.name, path: `/products/${product.slug}` },
+        ]}
       />
       {/* Dark Breadcrumb Banner for Transparent Nav */}
       <section className="relative bg-[#0A0F1D] text-white border-b border-slate-800 pt-32 pb-7 px-4 sm:px-6 lg:px-8 overflow-hidden">
@@ -404,6 +425,48 @@ export const ProductDetailPage: React.FC = () => {
           />
         );
       })()}
+
+      {/* Technical Engineering Guides Linked to This Component */}
+      {matchingBlogs.length > 0 && (
+        <section className="space-y-4 pt-4">
+          <div className="flex items-center justify-between">
+            <div>
+              <div className="text-[11px] font-mono font-bold text-[#EF7D01] uppercase tracking-wider flex items-center gap-1.5">
+                <BookOpen className="w-3.5 h-3.5" />
+                Engineering Documentation
+              </div>
+              <h2 className="text-xl font-bold text-slate-900 uppercase font-display mt-0.5">
+                Technical Guides for {product.series}
+              </h2>
+            </div>
+            <Link to="/blogs" className="text-xs font-mono font-bold text-[#EF7D01] hover:underline">
+              All Technical Guides →
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {matchingBlogs.map((blog) => (
+              <Link
+                key={blog.id}
+                to={`/blogs/${blog.slug}`}
+                className="bg-white border border-slate-200/90 hover:border-[#EF7D01] rounded-2xl p-5 shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-2.5 group"
+              >
+                <div className="space-y-1.5">
+                  <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase">
+                    {blog.category} • {blog.readTime}
+                  </div>
+                  <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors">
+                    {blog.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 line-clamp-2">{blog.summary}</p>
+                </div>
+                <span className="text-xs font-mono font-bold text-[#EF7D01] inline-flex items-center gap-1">
+                  Read Technical Guide <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Related Components */}
       {relatedProducts.length > 0 && (

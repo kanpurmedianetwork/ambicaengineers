@@ -8,6 +8,7 @@ import { productsData } from '../../infrastructure/data/products.data';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { Button } from '../components/ui/Button';
 import { SEOHead } from '../components/common/SEOHead';
+import { BreadcrumbSchema, ItemListSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { brandFAQs } from '../../infrastructure/data/faq.data';
 
@@ -106,6 +107,19 @@ export const BrandPage: React.FC = () => {
         description={seoData.description}
         canonicalPath={`/brands/${brand.id}`}
         image="https://www.ambicaengineers.in/images/og-image.jpg"
+      />
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', path: '/' },
+          { name: 'Brands', path: '/brands' },
+          { name: brand.name, path: `/brands/${brand.id}` },
+        ]}
+      />
+      <ItemListSchema
+        title={seoData.title}
+        description={seoData.description}
+        path={`/brands/${brand.id}`}
+        products={products}
       />
       {/* Brand Hero Banner */}
       <section className="relative bg-[#0A0F1D] text-white border-b border-slate-800 pt-32 pb-14 px-4 sm:px-6 lg:px-8 overflow-hidden shadow-xl">

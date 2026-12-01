@@ -1,25 +1,42 @@
 # Ambica Engineers & Lubricants Ltd
 
-> Ambica Engineers & Lubricants Ltd is a premier Indian industrial fluid power engineering supplier and stockist, providing authentic hydraulic pumps, motors, valves, European silicone-copper cushion pads for short-cycle hot presses, and complete wood panel processing solutions.
+> Ambica Engineers & Lubricants Ltd is a premier Indian industrial fluid power engineering supplier and stockist since 1982, providing genuine hydraulic pumps, motors, valves, European silicone-copper cushion pads for short-cycle hot presses, and complete wood panel processing solutions from Noida (Delhi NCR) and Ahmedabad across India and international export markets.
 
-## Core Product Categories & Solutions
+## Core Product Category Hubs
 
-- [Industrial Fluid Power Catalog](https://www.ambicaengineers.in/products): Complete industrial catalog of axial piston pumps, industrial vane pumps, internal gear pumps, directional valves, and filtration systems.
-- [Authorized Brands Directory](https://www.ambicaengineers.in/brands): Overview of genuine hydraulic OEM brands distributed and stocked by Ambica Engineers across India.
-- [European Silicone & Copper Cushion Pads](https://www.ambicaengineers.in/products/cushion-pad-silicon-copper): High-performance silicone and twilled copper wire mesh cushion compensation pads for short-cycle melamine and laminate hot presses.
-- [Wood Panel & Press Solutions](https://www.ambicaengineers.in/solutions/wood-panel): Machinery, turnkey processing lines, multi-opening hydraulic hot presses, and platen thermal insulation boards for particle board, MDF, and plywood manufacturing.
+- [Hydraulic Pumps Supplier India](https://www.ambicaengineers.in/hydraulic-pumps): Ex-stock axial piston, radial piston, internal gear, and industrial vane pumps from Bosch Rexroth, Polyhydron, Nachi, Huade, Voith, and Veljan.
+- [Hydraulic Motors](https://www.ambicaengineers.in/hydraulic-motors): High-torque fixed and variable displacement bent-axis and plug-in hydraulic motors from Bosch Rexroth (A6VM, A2FE) and Huade (HD-A2FM, HD-A2FE).
+- [Hydraulic Solenoid & Proportional Valves](https://www.ambicaengineers.in/hydraulic-valves): CETOP 03 / CETOP 05 wet-armature solenoid valves (Nachi SS-G01, SA-G03), Polyhydron modular stack valves, and Rexroth OBE proportional servo valves.
+- [European Hot Press Cushion Pads](https://www.ambicaengineers.in/cushion-pads): High-conductivity European silicone elastomer and twilled copper wire cushion compensation pads for short-cycle melamine and laminate hot presses.
+- [Hydraulic Oils & Mobile Filtration Units](https://www.ambicaengineers.in/lubrication-systems): Brenntag ISO VG 46/68 anti-wear hydraulic fluids and CleanLube Pro offline kidney-loop oil filtration carts.
+- [Complete Catalog](https://www.ambicaengineers.in/products): Searchable catalog of 29 genuine industrial components and machinery systems.
+- [Wood Panel & Press Solutions](https://www.ambicaengineers.in/solutions/wood-panel): Turnkey continuous MDF/particle board processing lines, multi-opening hydraulic hot presses, rotary airlock valves, press plates, and platen thermal insulation boards.
 
 ## Stockist Brands & Sourcing Partners
 
-- [Bosch Rexroth Hydraulics](https://www.ambicaengineers.in/brands/rexroth): Axial piston pumps (A10VSO, A4VSO, A7VO) and bent-axis hydraulic motors (A6VM, A2FE) for mobile and industrial applications.
-- [Polyhydron Systems](https://www.ambicaengineers.in/brands/polyhydron): High-pressure radial piston pumps (1R, 2R series), industrial valves, and cartridge systems.
-- [Nachi-Fujikoshi Hydraulics](https://www.ambicaengineers.in/brands/nachi): Variable volume piston pumps (PVS, PZS series) and energy-efficient wet-solenoid directional control valves (SS-G01, SA-G03).
-- [Huade Hydraulic](https://www.ambicaengineers.in/brands/huade): Variable displacement axial piston pumps (YCY14-1B series, HD-A8V), fixed displacement pumps (HD-A2F), and bent-axis motors (HD-A2FM).
+- [Authorized Brands Directory](https://www.ambicaengineers.in/brands): Overview of genuine hydraulic OEM brands distributed and stocked across India.
+- [Bosch Rexroth Hydraulics](https://www.ambicaengineers.in/brands/rexroth): Axial piston pumps (A10VSO, A4VSO, A7VO) and bent-axis hydraulic motors (A6VM, A2FE).
+- [Polyhydron Systems](https://www.ambicaengineers.in/brands/polyhydron): High-pressure 400-bar radial piston pumps (1R, 2R, 11RC series), check valves, and modular cartridge valves.
+- [Nachi-Fujikoshi Hydraulics](https://www.ambicaengineers.in/brands/nachi): Variable volume piston pumps (PVS, PZS series) and wet-solenoid directional control valves (SS-G01, SA-G03).
+- [Huade Hydraulic](https://www.ambicaengineers.in/brands/huade): Licensed German precision axial piston pumps (YCY14-1B, HD-A8V, HD-A2F) and bent-axis motors (HD-A2FM, HD-A2FE).
 - [Voith Turbo](https://www.ambicaengineers.in/brands/voith): Ultra-low-noise high-pressure internal gear pumps (IPV and IPH series).
 - [Veljan Hydrair](https://www.ambicaengineers.in/brands/veljan): High-performance single and double industrial vane pumps (T6C, T7B series).
 
+## Technical Engineering Guides (SEO / AEO Knowledge Hub)
+
+- [Technical Guides Hub](https://www.ambicaengineers.in/blogs): Index of all fluid power sizing, OEM interchange, and hot press maintenance articles.
+- [Hydraulic Axial Piston Pump Selection Guide](https://www.ambicaengineers.in/blogs/hydraulic-axial-piston-pump-selection-guide): Swashplate mechanics, displacement equations, DR/DFR1 controls, and Rexroth vs Huade cross-reference.
+- [Rexroth A10VSO vs Huade HD-A10VSO Interchange Guide](https://www.ambicaengineers.in/blogs/rexroth-a10vso-vs-huade-hda10vso-pump-interchange-guide): Dimensional SAE/ISO flanges, spline shafts, ports, and DFR1 compensator matching.
+- [Hydraulic Press Cylinder Tonnage & Seal Maintenance](https://www.ambicaengineers.in/blogs/hydraulic-press-cylinder-tonnage-calculation-seal-maintenance): Metric tonnage formulas, pre-fill decompression, and PTFE chevron packing care.
+- [Silicone & Copper Cushion Pads Hot Press Guide](https://www.ambicaengineers.in/blogs/silicon-copper-cushion-pads-hot-press-guide): Equalizing platen pressure, preventing melamine burning, and extending stainless press plate life.
+- [Short Cycle Laminate Press Troubleshooting Guide](https://www.ambicaengineers.in/blogs/short-cycle-laminate-press-troubleshooting-melamine-cushion-pads): Diagnostics matrix for yellowing, white resin haze, telegraphing, and orange peel defects.
+- [Polyhydron Radial Piston Pump 400-Bar Guide](https://www.ambicaengineers.in/blogs/polyhydron-radial-piston-pump-maintenance-guide): Valve-controlled 1R, 2R, and 11RC maintenance and suction troubleshooting.
+- [Proportional vs Servo Valves Guide](https://www.ambicaengineers.in/blogs/proportional-valves-vs-servo-valves-industrial-guide): Dynamic frequency response, hysteresis, 24V OBE electronics, and CETOP sizing.
+- [Directional Solenoid Valve Troubleshooting](https://www.ambicaengineers.in/blogs/directional-solenoid-valve-troubleshooting-spool-sticking-coil-burnout): AC/DC inrush coil burnout prevention, wet-armature benefits, and CETOP bolt torque specs.
+- [Wood Panel & MDF Press Maintenance Checklist](https://www.ambicaengineers.in/blogs/wood-panel-mdf-press-line-maintenance-checklist): Daily and monthly inspection protocols for continuous press lines and rotary airlock feeders.
+
 ## Corporate & Support
 
-- [About Us](https://www.ambicaengineers.in/about-us): Corporate overview, decades of fluid power engineering expertise, central warehousing hubs, and quality testing standards.
-- [Contact & RFQ Desk](https://www.ambicaengineers.in/contact): Direct technical assistance, rapid RFQ quotation desk, emergency breakdown dispatch, and central office consultation.
-- [Industrial Trade Events](https://www.ambicaengineers.in/events): National and international industry trade fair participation including DelhiWood and Matecia.
+- [About Us](https://www.ambicaengineers.in/about-us): Corporate overview, 44+ years of fluid power legacy since 1982, and quality testing standards.
+- [Contact & RFQ Desk](https://www.ambicaengineers.in/contact): Direct engineering consultation (+91 7600025020), rapid RFQ quotation, and Noida Sector 136 Experience Centre.
+- [Industrial Trade Events](https://www.ambicaengineers.in/events): Trade fair participation including IndiaWood, DelhiWood, and Matecia.
