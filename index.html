@@ -36,10 +36,9 @@
     <meta name="theme-color" content="#0A0F1D" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
-    <!-- Performance & Font Preloads -->
+    <!-- Performance & Async Font Loading (Zero render-blocking or LCP competition) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -93,7 +92,7 @@
     <div id="root">
       <div style="min-height:100vh;background:#0A0F1D;color:#fff;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;">
         <header style="height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:rgba(10,15,29,0.85);">
-          <img src="/images/logo.png" alt="Ambica Engineers & Lubricants Ltd" style="height:44px;width:auto;" />
+          <img src="/images/logo.webp" alt="Ambica Engineers & Lubricants Ltd" width="206" height="44" style="height:44px;width:auto;" />
         </header>
         <section style="padding:120px 24px 80px;max-width:1280px;margin:0 auto;">
           <div style="display:inline-block;padding:4px 14px;border-radius:9999px;background:rgba(239,125,1,0.15);color:#EF7D01;font-size:12px;font-weight:700;letter-spacing:0.05em;margin-bottom:16px;">

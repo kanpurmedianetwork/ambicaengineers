@@ -36,7 +36,20 @@ async function runPrerender() {
   if (!fs.existsSync(templatePath)) {
     throw new Error('dist/index.html not found! Run client build first.');
   }
-  const baseTemplate = fs.readFileSync(templatePath, 'utf8');
+  const baseTemplateRaw = fs.readFileSync(templatePath, 'utf8');
+
+  // Inline built main CSS directly into <head> to eliminate render-blocking CSS round-trip on mobile Slow 4G
+  let baseTemplate = baseTemplateRaw;
+  const cssLinkMatch = baseTemplate.match(/<link\s+rel=["']stylesheet["'][^>]*href=["'](\/assets\/index-[^"']+\.css)["'][^>]*>/i);
+  if (cssLinkMatch) {
+    const cssRelPath = cssLinkMatch[1].replace(/^\//, '');
+    const cssDiskPath = path.join(distDir, cssRelPath);
+    if (fs.existsSync(cssDiskPath)) {
+      const cssContent = fs.readFileSync(cssDiskPath, 'utf8');
+      baseTemplate = baseTemplate.replace(cssLinkMatch[0], `<style data-inlined-vite-css="true">${cssContent}</style>`);
+      console.log(`✓ Inlined critical stylesheet (${cssRelPath}, ${(cssContent.length / 1024).toFixed(1)} KB raw) into SSR template.`);
+    }
+  }
 
   console.log(`2. Prerendering ${allRoutes.length} static routes...`);
 
@@ -129,6 +142,16 @@ async function runPrerender() {
       /<meta\s+name=["']twitter:image["']\s+content=["'][\s\S]*?["']\s*\/?>/i,
       `<meta name="twitter:image" content="${safeImage}" />`
     );
+
+    // Strip non-blog routes' eager data-blogs modulepreload to reduce network contention
+    if (!route.path.startsWith('/blogs')) {
+      pageHtml = pageHtml.replace(/<link\s+rel=["']modulepreload["'][^>]*href=["'][^"']*data-blogs[^"']*["'][^>]*>\s*/gi, '');
+    }
+
+    // Only keep Hero LCP preload on Homepage (avoid wasting mobile bandwidth on subpages)
+    if (route.path !== '/') {
+      pageHtml = pageHtml.replace(/<link\s+rel=["']preload["'][^>]*href=["']\/images\/products\/rexroth-a10vso\.webp["'][^>]*>\s*/gi, '');
+    }
 
     // Replace <div id="root">...</div> with prerendered body
     const rootStart = pageHtml.indexOf('<div id="root">');

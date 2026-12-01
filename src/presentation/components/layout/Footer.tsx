@@ -39,8 +39,12 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center">
               <img 
-                src="/images/logo.png" 
+                src="/images/logo.webp" 
                 alt="Ambica Engineers & Lubricants Ltd" 
+                width={187}
+                height={40}
+                loading="lazy"
+                decoding="async"
                 className="h-10 w-auto object-contain brightness-115 drop-shadow-[0_2px_10px_rgba(239,125,1,0.2)]" 
                 onError={(e) => { e.currentTarget.style.display = 'none'; }}
               />
