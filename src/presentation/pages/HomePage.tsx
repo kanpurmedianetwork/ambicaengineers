@@ -6,9 +6,6 @@ import {
   Cpu, 
   Flame, 
   Building2, 
-  CheckCircle2, 
-  Send,
-  Gauge,
   Sparkles,
   Zap,
   Globe2,
@@ -17,7 +14,6 @@ import {
   Quote
 } from 'lucide-react';
 import { Button } from '../components/ui/Button';
-import { Card } from '../components/ui/Card';
 import { Badge } from '../components/ui/Badge';
 import { ProductCard } from '../components/catalog/ProductCard';
 import { productsData } from '../../infrastructure/data/products.data';
@@ -29,7 +25,7 @@ import { SEOHead } from '../components/common/SEOHead';
 import { OrganizationSchema } from '../components/common/StructuredData';
 import { FAQSection } from '../components/common/FAQSection';
 import { homeFAQs } from '../../infrastructure/data/faq.data';
-import { blogsData } from '../../infrastructure/data/blogs.data';
+import { featuredBlogsMeta } from '../../infrastructure/data/featuredBlogsMeta';
 import seoConfig from '../../infrastructure/data/seoConfig.json';
 
 export const HomePage: React.FC = () => {
@@ -146,7 +142,7 @@ export const HomePage: React.FC = () => {
             {/* Left Column: Headline & Direct Action */}
             <div className="lg:col-span-7 space-y-7 text-left">
               {/* Top High-Tech Live Indicator */}
-              <div className="inline-flex flex-wrap items-center gap-2.5 bg-[#0A0F1D]/85 backdrop-blur-md border border-[#EF7D01]/50 px-3.5 py-1.5 rounded-full shadow-lg">
+              <div className="inline-flex flex-wrap items-center gap-2.5 bg-[#0A0F1D]/95 border border-[#EF7D01]/50 px-3.5 py-1.5 rounded-full shadow-lg">
                 <span className="relative flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#EF7D01] opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#EF7D01]" />
@@ -200,22 +196,22 @@ export const HomePage: React.FC = () => {
 
               {/* Real-Time Telemetry Metrics Bar */}
               <div className="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 border-t border-slate-800/80">
-                <div className="bg-[#0A0F1D]/80 backdrop-blur-md border border-slate-800 rounded-xl p-3 hover:border-[#EF7D01]/50 transition-colors">
+                <div className="bg-[#0A0F1D]/90 border border-slate-800 rounded-xl p-3 hover:border-[#EF7D01]/50 transition-colors">
                   <div className="text-xl sm:text-2xl font-extrabold text-[#EF7D01] font-mono tracking-tight">350 BAR</div>
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">Operating Pressure</div>
                 </div>
 
-                <div className="bg-[#0A0F1D]/80 backdrop-blur-md border border-slate-800 rounded-xl p-3 hover:border-white/30 transition-colors">
+                <div className="bg-[#0A0F1D]/90 border border-slate-800 rounded-xl p-3 hover:border-white/30 transition-colors">
                   <div className="text-xl sm:text-2xl font-extrabold text-white font-mono tracking-tight">220°C</div>
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">Cushion Heat Buffer</div>
                 </div>
 
-                <div className="bg-[#0A0F1D]/80 backdrop-blur-md border border-slate-800 rounded-xl p-3 hover:border-white/30 transition-colors">
+                <div className="bg-[#0A0F1D]/90 border border-slate-800 rounded-xl p-3 hover:border-white/30 transition-colors">
                   <div className="text-xl sm:text-2xl font-extrabold text-white font-mono tracking-tight">15,000+</div>
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">Spares In Stock</div>
                 </div>
 
-                <div className="bg-[#0A0F1D]/80 backdrop-blur-md border border-slate-800 rounded-xl p-3 hover:border-[#EF7D01]/50 transition-colors">
+                <div className="bg-[#0A0F1D]/90 border border-slate-800 rounded-xl p-3 hover:border-[#EF7D01]/50 transition-colors">
                   <div className="text-xl sm:text-2xl font-extrabold text-[#EF7D01] font-mono tracking-tight">42+ YRS</div>
                   <div className="text-[10px] font-mono text-slate-400 uppercase tracking-wider mt-0.5">Industry Trust</div>
                 </div>
@@ -224,18 +220,18 @@ export const HomePage: React.FC = () => {
 
             {/* Right Column: Clean White Interactive Telemetry Showcase Card */}
             <div className="lg:col-span-5">
-              <div className="bg-white/95 backdrop-blur-md text-slate-900 border border-white/30 rounded-3xl p-6 shadow-2xl shadow-black/40 relative overflow-hidden">
-                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#EF7D01] via-amber-500 to-[#0A0F1D]" />
+              <div className="bg-white text-slate-900 border border-white/30 rounded-3xl p-6 shadow-2xl shadow-black/40 relative overflow-hidden">
+                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#B84400] via-amber-500 to-[#0A0F1D]" />
                 {/* Header HUD */}
                 <div className="flex items-center justify-between pb-4 border-b border-slate-100">
                   <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#EF7D01]" />
+                    <Sparkles className="w-4 h-4 text-[#B84400]" />
                     <span className="text-xs font-mono font-bold text-slate-900 uppercase tracking-wider">
                       Featured Engineering Spares
                     </span>
                   </div>
                   <span className="text-[10px] font-mono text-emerald-700 font-semibold bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full flex items-center gap-1">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse" />
                     IN STOCK
                   </span>
                 </div>
@@ -246,8 +242,8 @@ export const HomePage: React.FC = () => {
                     onClick={() => setActiveHeroTab('pump')}
                     className={`py-1.5 px-2 text-[11px] font-mono font-bold rounded-lg transition-all ${
                       activeHeroTab === 'pump'
-                        ? 'bg-[#EF7D01] text-white shadow-xs'
-                        : 'bg-slate-100 text-slate-600 hover:text-slate-900'
+                        ? 'bg-[#B84400] text-white shadow-xs'
+                        : 'bg-slate-100 text-slate-700 hover:text-slate-900'
                     }`}
                   >
                     Piston Pump
@@ -256,8 +252,8 @@ export const HomePage: React.FC = () => {
                     onClick={() => setActiveHeroTab('cushion')}
                     className={`py-1.5 px-2 text-[11px] font-mono font-bold rounded-lg transition-all ${
                       activeHeroTab === 'cushion'
-                        ? 'bg-[#EF7D01] text-white shadow-xs'
-                        : 'bg-slate-100 text-slate-600 hover:text-slate-900'
+                        ? 'bg-[#B84400] text-white shadow-xs'
+                        : 'bg-slate-100 text-slate-700 hover:text-slate-900'
                     }`}
                   >
                     Cushion Pad
@@ -266,8 +262,8 @@ export const HomePage: React.FC = () => {
                     onClick={() => setActiveHeroTab('valve')}
                     className={`py-1.5 px-2 text-[11px] font-mono font-bold rounded-lg transition-all ${
                       activeHeroTab === 'valve'
-                        ? 'bg-[#EF7D01] text-white shadow-xs'
-                        : 'bg-slate-100 text-slate-600 hover:text-slate-900'
+                        ? 'bg-[#B84400] text-white shadow-xs'
+                        : 'bg-slate-100 text-slate-700 hover:text-slate-900'
                     }`}
                   >
                     Solenoid Valve
@@ -279,9 +275,9 @@ export const HomePage: React.FC = () => {
                   <img
                     src={currentHeroItem.imageUrl}
                     alt={currentHeroItem.name}
-                    width={400}
-                    height={260}
-                    decoding="async"
+                    width={440}
+                    height={293}
+                    decoding="sync"
                     fetchPriority="high"
                     className="max-h-52 max-w-[85%] object-contain transition-transform duration-500 group-hover:scale-105"
                   />
@@ -296,7 +292,7 @@ export const HomePage: React.FC = () => {
                 {/* Telemetry Detail Grid */}
                 <div className="space-y-3">
                   <div>
-                    <div className="text-[11px] font-mono text-[#EF7D01] font-semibold uppercase">
+                    <div className="text-[11px] font-mono text-[#B84400] font-semibold uppercase">
                       {currentHeroItem.series}
                     </div>
                     <div className="text-sm font-bold text-slate-900 truncate">
@@ -306,11 +302,11 @@ export const HomePage: React.FC = () => {
 
                   <div className="grid grid-cols-2 gap-2 text-[11px] font-mono bg-slate-50 p-3 rounded-xl border border-slate-100">
                     <div>
-                      <span className="text-slate-400 text-[9px] block uppercase">Rating / Capacity</span>
+                      <span className="text-slate-600 text-[9px] block uppercase">Rating / Capacity</span>
                       <strong className="text-slate-900">{currentHeroItem.pressure}</strong>
                     </div>
                     <div>
-                      <span className="text-slate-400 text-[9px] block uppercase">Flow / Thermal</span>
+                      <span className="text-slate-600 text-[9px] block uppercase">Flow / Thermal</span>
                       <strong className="text-slate-900">{currentHeroItem.displacement}</strong>
                     </div>
                   </div>
@@ -329,7 +325,8 @@ export const HomePage: React.FC = () => {
 
                     <Link
                       to={`/products/${currentHeroItem.targetSlug}`}
-                      className="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 transition-all text-xs flex items-center justify-center"
+                      aria-label={`View technical specifications for ${currentHeroItem.name}`}
+                      className="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 transition-all text-xs flex items-center justify-center"
                     >
                       <ArrowRight className="w-4 h-4" />
                     </Link>
@@ -349,15 +346,15 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
           <div>
-            <div className="text-xs font-mono font-semibold text-[#EF7D01] uppercase tracking-widest flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#EF7D01]" />
+            <div className="text-xs font-mono font-semibold text-[#B84400] uppercase tracking-widest flex items-center gap-1.5">
+              <ShieldCheck className="w-4 h-4 text-[#B84400]" />
               Specialized Core Divisions
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 uppercase font-display mt-1">
               Industrial Engineering Capabilities
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-slate-500 max-w-md">
+          <p className="text-xs sm:text-sm text-slate-600 max-w-md">
             Delivering OEM reliability for high-tonnage multi-opening hot presses, continuous panel manufacturing lines, and automated industrial machinery.
           </p>
         </div>
@@ -366,10 +363,10 @@ export const HomePage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           
           {/* Bento Card 1: High Pressure Fluid Power (Span 2 on lg) */}
-          <div className="lg:col-span-2 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#EF7D01]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-2 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#B84400]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <div className="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-[#EF7D01]">
+                <div className="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-[#B84400]">
                   <Cpu className="w-6 h-6" />
                 </div>
                 <Badge variant="amber" size="sm">
@@ -378,7 +375,7 @@ export const HomePage: React.FC = () => {
               </div>
               
               <div>
-                <h3 className="text-2xl font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors">
+                <h3 className="text-2xl font-bold text-slate-900 group-hover:text-[#B84400] transition-colors">
                   High-Pressure Fluid Power &amp; Hydraulic Systems
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 max-w-xl">
@@ -388,37 +385,37 @@ export const HomePage: React.FC = () => {
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                 <div className="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                  <span className="text-[10px] font-mono text-slate-400 block uppercase">Brand Origin</span>
+                  <span className="text-[10px] font-mono text-slate-600 block uppercase">Brand Origin</span>
                   <span className="text-xs font-bold text-slate-900">Bosch Rexroth</span>
                 </div>
                 <div className="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                  <span className="text-[10px] font-mono text-slate-400 block uppercase">Japanese Spec</span>
+                  <span className="text-[10px] font-mono text-slate-600 block uppercase">Japanese Spec</span>
                   <span className="text-xs font-bold text-slate-900">Nachi Fujikoshi</span>
                 </div>
                 <div className="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                  <span className="text-[10px] font-mono text-slate-400 block uppercase">Indian OEM</span>
+                  <span className="text-[10px] font-mono text-slate-600 block uppercase">Indian OEM</span>
                   <span className="text-xs font-bold text-slate-900">Polyhydron Belgaum</span>
                 </div>
                 <div className="bg-slate-50 p-3 rounded-xl border border-slate-100">
-                  <span className="text-[10px] font-mono text-slate-400 block uppercase">Fast Dispatch</span>
-                  <span className="text-xs font-bold text-emerald-600">Same-Day Stock</span>
+                  <span className="text-[10px] font-mono text-slate-600 block uppercase">Fast Dispatch</span>
+                  <span className="text-xs font-bold text-emerald-700">Same-Day Stock</span>
                 </div>
               </div>
             </div>
 
             <div className="pt-2 flex items-center justify-between border-t border-slate-100">
-              <Link to="/products?category=hydraulic-pumps" className="text-xs font-bold text-[#EF7D01] hover:text-[#D66D00] inline-flex items-center gap-1.5">
+              <Link to="/products?category=hydraulic-pumps" className="text-xs font-bold text-[#B84400] hover:text-[#9A3412] inline-flex items-center gap-1.5 min-h-[36px] py-1.5">
                 Explore Hydraulic Catalog <ArrowRight className="w-4 h-4" />
               </Link>
-              <span className="text-[11px] font-mono text-slate-400">DIN 24340 / CETOP Ready</span>
+              <span className="text-[11px] font-mono text-slate-600">DIN 24340 / CETOP Ready</span>
             </div>
           </div>
 
           {/* Bento Card 2: European Cushion Pads (Span 1 on lg) */}
-          <div className="bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#EF7D01]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
+          <div className="bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#B84400]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <div className="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-[#EF7D01]">
+                <div className="w-12 h-12 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-[#B84400]">
                   <Flame className="w-6 h-6" />
                 </div>
                 <Badge variant="amber" size="sm" pulse>
@@ -438,7 +435,7 @@ export const HomePage: React.FC = () => {
               <div className="bg-slate-50 p-3 rounded-xl border border-slate-100 space-y-1.5 text-[11px] font-mono">
                 <div className="flex justify-between text-slate-600">
                   <span>Operating Temp:</span>
-                  <span className="text-[#EF7D01] font-bold">Up to 220°C</span>
+                  <span className="text-[#B84400] font-bold">Up to 220°C</span>
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>Standard Formats:</span>
@@ -448,16 +445,16 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="pt-2 border-t border-slate-100">
-              <Link to="/products/cushion-pad-silicon-copper" className="text-xs font-bold text-[#EF7D01] hover:text-[#D66D00] inline-flex items-center gap-1.5">
+              <Link to="/products/cushion-pad-silicon-copper" className="text-xs font-bold text-[#B84400] hover:text-[#9A3412] inline-flex items-center gap-1.5 min-h-[36px] py-1.5">
                 Inspect Cushion Specs <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
 
           {/* Bento Card 3: 24/7 Breakdown Dispatch */}
-          <div className="bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#EF7D01]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
+          <div className="bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#B84400]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
-              <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
+              <div className="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-700">
                 <Zap className="w-6 h-6" />
               </div>
 
@@ -470,7 +467,7 @@ export const HomePage: React.FC = () => {
                 </p>
               </div>
 
-              <div className="text-[11px] font-mono text-slate-500 space-y-1">
+              <div className="text-[11px] font-mono text-slate-600 space-y-1">
                 <div>• Technical Helpline: <strong>+91 7600025020</strong></div>
                 <div>• Direct WhatsApp Dispatch Desk</div>
               </div>
@@ -481,7 +478,7 @@ export const HomePage: React.FC = () => {
                 href={`https://wa.me/${companyData.contact.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-bold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1.5"
+                className="text-xs font-bold text-emerald-700 hover:text-emerald-800 inline-flex items-center gap-1.5 min-h-[36px] py-1.5"
               >
                 Contact Breakdown Desk <ArrowRight className="w-4 h-4" />
               </a>
@@ -489,10 +486,10 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Bento Card 4: Noida Experience Centre (Span 2 on lg) */}
-          <div className="lg:col-span-2 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#EF7D01]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-2 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:border-[#B84400]/50 transition-all duration-300 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex items-center justify-between">
-                <div className="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600">
+                <div className="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-700">
                   <Building2 className="w-6 h-6" />
                 </div>
                 <Badge variant="blue" size="sm">
@@ -522,10 +519,10 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="pt-2 flex items-center justify-between border-t border-slate-100">
-              <Link to="/contact" className="text-xs font-bold text-[#EF7D01] hover:text-[#D66D00] inline-flex items-center gap-1.5">
+              <Link to="/contact" className="text-xs font-bold text-[#B84400] hover:text-[#9A3412] inline-flex items-center gap-1.5 min-h-[36px] py-1.5">
                 Book Experience Centre Visit <ArrowRight className="w-4 h-4" />
               </Link>
-              <span className="text-[11px] font-mono text-slate-400">Noida Expressway Corridor</span>
+              <span className="text-[11px] font-mono text-slate-600">Noida Expressway Corridor</span>
             </div>
           </div>
 
@@ -537,15 +534,15 @@ export const HomePage: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
-              <div className="text-xs font-mono font-semibold text-[#EF7D01] uppercase tracking-widest flex items-center gap-1.5">
-                <Globe2 className="w-4 h-4 text-[#EF7D01]" />
+              <div className="text-xs font-mono font-semibold text-[#B84400] uppercase tracking-widest flex items-center gap-1.5">
+                <Globe2 className="w-4 h-4 text-[#B84400]" />
                 Global OEM Distribution Network
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 uppercase font-display mt-1">
                 Stockist
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-slate-500 max-w-md">
+            <p className="text-xs sm:text-sm text-slate-600 max-w-md">
               We maintain direct stock and distribution partnerships with global fluid power leaders, ensuring immediate dispatch and verified authentic components.
             </p>
           </div>
@@ -555,34 +552,37 @@ export const HomePage: React.FC = () => {
               <Link
                 key={brand.id}
                 to={`/brands/${brand.id}`}
-                className="bg-slate-50/80 border border-slate-200/90 hover:border-[#EF7D01]/50 rounded-2xl p-4 text-center flex flex-col items-center justify-between group transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
+                className="bg-slate-50/80 border border-slate-200/90 hover:border-[#B84400]/50 rounded-2xl p-4 text-center flex flex-col items-center justify-between group transition-all duration-200 hover:-translate-y-1 hover:shadow-md"
               >
                 <div className="w-full flex flex-col items-center">
-                  <span className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase tracking-widest block mb-2.5 bg-orange-50/90 py-0.5 px-2 rounded-full border border-orange-200">
+                  <span className="text-[10px] font-mono font-bold text-[#B84400] uppercase tracking-widest block mb-2.5 bg-orange-50/90 py-0.5 px-2 rounded-full border border-orange-200">
                     {brand.countryOfOrigin}
                   </span>
                   
                   {/* Brand Partner Visual Logo */}
-                  <div className="h-16 w-full flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-200/80 group-hover:border-[#EF7D01]/40 transition-all shadow-sm">
+                  <div className="h-16 w-full flex items-center justify-center p-2 mb-3 bg-white rounded-xl border border-slate-200/80 group-hover:border-[#B84400]/40 transition-all shadow-sm">
                     {brand.logoUrl ? (
                       <img
                         src={brand.logoUrl}
                         alt={`${brand.name} logo`}
+                        width={160}
+                        height={48}
                         className="max-h-10 max-w-[88%] object-contain filter contrast-105 group-hover:scale-105 transition-transform duration-200"
                         loading="lazy"
+                        decoding="async"
                       />
                     ) : (
                       <div className="text-xs font-bold text-slate-700">{brand.name}</div>
                     )}
                   </div>
 
-                  <div className="text-xs font-extrabold text-slate-900 group-hover:text-[#EF7D01] transition-colors leading-snug">
+                  <div className="text-xs font-extrabold text-slate-900 group-hover:text-[#B84400] transition-colors leading-snug">
                     {brand.name}
                   </div>
                 </div>
 
-                <div className="mt-3 text-[10px] font-mono text-slate-500 group-hover:text-slate-900 uppercase tracking-wider flex items-center gap-1">
-                  Series Catalog <ArrowRight className="w-3 h-3 text-[#EF7D01]" />
+                <div className="mt-3 text-[10px] font-mono text-slate-600 group-hover:text-slate-900 uppercase tracking-wider flex items-center gap-1">
+                  Series Catalog <ArrowRight className="w-3 h-3 text-[#B84400]" />
                 </div>
               </Link>
             ))}
@@ -594,7 +594,7 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
           <div>
-            <div className="text-xs font-mono font-semibold text-[#EF7D01] uppercase tracking-widest">
+            <div className="text-xs font-mono font-semibold text-[#B84400] uppercase tracking-widest">
               OEM Certified Catalog
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 uppercase font-display mt-1">
@@ -619,7 +619,7 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl bg-gradient-to-r from-orange-50 via-white to-orange-50/50 border border-orange-200/90 p-8 sm:p-12 shadow-sm">
           <div className="max-w-2xl space-y-6">
-            <div className="inline-flex items-center gap-2 bg-orange-100 text-[#EF7D01] px-3 py-1 rounded-full text-xs font-semibold">
+            <div className="inline-flex items-center gap-2 bg-orange-100 text-[#9A3412] px-3 py-1 rounded-full text-xs font-semibold">
               <Flame className="w-3.5 h-3.5" />
               Specialized Wood Panel Technology
             </div>
@@ -649,7 +649,10 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative rounded-3xl bg-[#0A0F1D] border-2 border-slate-800 p-8 sm:p-12 shadow-2xl overflow-hidden">
           <Quote className="w-64 h-64 text-white/[0.03] absolute -bottom-12 -right-12 pointer-events-none" />
-          <div className="absolute top-0 right-1/4 w-80 h-80 bg-[#EF7D01]/10 rounded-full blur-3xl pointer-events-none" />
+          <div
+            className="absolute inset-0 pointer-events-none"
+            style={{ background: 'radial-gradient(circle at 75% 15%, rgba(239, 125, 1, 0.14), transparent 50%)' }}
+          />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
             {/* CMD Portrait */}
@@ -658,14 +661,14 @@ export const HomePage: React.FC = () => {
                 <img
                   src="/images/leadership/mohit-chhajer-md.webp"
                   alt={`${companyData.managingDirector} - Chairman & Managing Director`}
-                  width={976}
-                  height={994}
+                  width={560}
+                  height={570}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover object-top filter brightness-105 contrast-105 group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1D] via-transparent to-transparent opacity-85" />
-                <div className="absolute bottom-3 inset-x-3 p-2.5 rounded-xl bg-[#0A0F1D]/80 backdrop-blur-md border border-slate-700/80 text-center">
+                <div className="absolute bottom-3 inset-x-3 p-2.5 rounded-xl bg-[#0A0F1D]/90 border border-slate-700/80 text-center">
                   <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase tracking-wider">
                     CHAIRMAN &amp; MANAGING DIRECTOR
                   </div>
@@ -704,7 +707,7 @@ export const HomePage: React.FC = () => {
                 <div>
                   <Link
                     to="/about-us"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#EF7D01] hover:bg-[#D66D00] text-white font-bold text-sm shadow-md hover:shadow-lg hover:shadow-orange-500/25 active:scale-[0.98] transition-all group"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#B84400] hover:bg-[#9A3412] text-white font-bold text-sm shadow-md hover:shadow-lg hover:shadow-orange-500/25 active:scale-[0.98] transition-all group"
                   >
                     <span>Read Full Story</span>
                     <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -720,14 +723,14 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 pb-4">
           <div>
-            <div className="text-xs font-mono font-semibold text-[#EF7D01] uppercase tracking-widest">
+            <div className="text-xs font-mono font-semibold text-[#B84400] uppercase tracking-widest">
               Engineering Knowledge Hub &amp; Sizing Guides
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 uppercase font-display mt-1">
               Technical Guides, Interchange &amp; Diagnostics
             </h2>
           </div>
-          <Link to="/blogs" className="text-xs font-mono font-bold text-[#EF7D01] hover:underline inline-flex items-center gap-1">
+          <Link to="/blogs" className="text-xs font-mono font-bold text-[#B84400] hover:underline inline-flex items-center gap-1 min-h-[36px] py-1.5">
             Explore All 9 Technical Guides <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -738,39 +741,39 @@ export const HomePage: React.FC = () => {
             <Link
               key={cat.id}
               to={cat.path}
-              className="bg-white border border-slate-200/90 hover:border-[#EF7D01] rounded-2xl p-4 shadow-xs hover:shadow-md transition-all flex items-center justify-between gap-2 group"
+              className="bg-white border border-slate-200/90 hover:border-[#B84400] rounded-2xl p-4 shadow-xs hover:shadow-md transition-all flex items-center justify-between gap-2 group"
             >
               <div>
-                <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase">Category Hub</div>
-                <div className="text-xs font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors mt-0.5">
+                <div className="text-[10px] font-mono font-bold text-[#B84400] uppercase">Category Hub</div>
+                <div className="text-xs font-bold text-slate-900 group-hover:text-[#B84400] transition-colors mt-0.5">
                   {cat.name}
                 </div>
               </div>
-              <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#EF7D01] shrink-0" />
+              <ArrowRight className="w-4 h-4 text-slate-600 group-hover:text-[#B84400] shrink-0" />
             </Link>
           ))}
         </div>
 
         {/* Featured Technical Guides */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {blogsData.slice(0, 3).map((post) => (
+          {featuredBlogsMeta.map((post) => (
             <Link
               key={post.id}
               to={`/blogs/${post.slug}`}
-              className="bg-white border border-slate-200/90 rounded-2xl p-6 shadow-xs hover:border-[#EF7D01] hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
+              className="bg-white border border-slate-200/90 rounded-2xl p-6 shadow-xs hover:border-[#B84400] hover:shadow-md transition-all flex flex-col justify-between space-y-4 group"
             >
               <div className="space-y-2">
-                <div className="text-[10px] font-mono font-bold text-[#EF7D01] uppercase tracking-wider">
+                <div className="text-[10px] font-mono font-bold text-[#B84400] uppercase tracking-wider">
                   {post.category} • {post.readTime}
                 </div>
-                <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#EF7D01] transition-colors leading-snug">
+                <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#B84400] transition-colors leading-snug">
                   {post.title}
                 </h3>
                 <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
                   {post.summary}
                 </p>
               </div>
-              <span className="text-xs font-mono font-bold text-[#EF7D01] inline-flex items-center gap-1">
+              <span className="text-xs font-mono font-bold text-[#B84400] inline-flex items-center gap-1">
                 Read Technical Guide <ArrowRight className="w-3.5 h-3.5" />
               </span>
             </Link>
@@ -798,12 +801,12 @@ export const HomePage: React.FC = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-4">
             <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2.5">
-              <div className="text-[#EF7D01] font-mono font-bold text-sm flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#EF7D01] animate-ping" />
+              <div className="text-[#B84400] font-mono font-bold text-sm flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-[#B84400]" />
                 ISO 9001:2015
               </div>
               <h3 className="text-sm font-bold text-slate-900 uppercase font-mono">Certified Quality</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Full traceability, pressure bench test reports, and certificate of conformance with every component.
               </p>
             </div>
@@ -811,7 +814,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2.5">
               <div className="text-sky-700 font-mono font-bold text-sm">DIN / SAE / CETOP</div>
               <h3 className="text-sm font-bold text-slate-900 uppercase font-mono">Global Standards</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Interchangeable mounting interfaces matching German, Japanese, and American machine designs.
               </p>
             </div>
@@ -819,7 +822,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2.5">
               <div className="text-emerald-700 font-mono font-bold text-sm">Worldwide Export</div>
               <h3 className="text-sm font-bold text-slate-900 uppercase font-mono">Express Freight</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Air and sea freight dispatch to the Middle East, Southeast Asia, and Africa with multimodal cargo tracking.
               </p>
             </div>
@@ -827,7 +830,7 @@ export const HomePage: React.FC = () => {
             <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2.5">
               <div className="text-orange-700 font-mono font-bold text-sm">Custom RFQ &amp; BOM</div>
               <h3 className="text-sm font-bold text-slate-900 uppercase font-mono">Multi-Currency</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Fast turn-around proforma quotes in INR, USD, and EUR with direct commercial engineering consultation.
               </p>
             </div>

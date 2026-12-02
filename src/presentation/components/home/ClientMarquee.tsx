@@ -1,5 +1,5 @@
 import React from 'react';
-import { Building2, ShieldCheck } from 'lucide-react';
+import { ShieldCheck } from 'lucide-react';
 import { clientsData } from '../../../infrastructure/data/clients.data';
 
 export const ClientMarquee: React.FC = () => {
@@ -13,11 +13,14 @@ export const ClientMarquee: React.FC = () => {
   const marqueeRow2 = [...row2, ...row2];
 
   return (
-    <section className="py-16 bg-[#F8FAFC] border-y border-slate-200/80 overflow-hidden relative">
+    <section
+      className="py-16 bg-[#F8FAFC] border-y border-slate-200/80 overflow-hidden relative"
+      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 480px' }}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 text-center space-y-3">
         <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200/80 px-3.5 py-1 rounded-full">
-          <ShieldCheck className="w-4 h-4 text-[#EF7D01]" />
-          <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#EF7D01]">
+          <ShieldCheck className="w-4 h-4 text-[#B84400]" />
+          <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#B84400]">
             Partners in Manufacturing Excellence
           </span>
         </div>
@@ -26,7 +29,7 @@ export const ClientMarquee: React.FC = () => {
           Trusted by 500+ Wood Panel &amp; Industrial Leaders
         </h2>
         
-        <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto leading-relaxed">
           Supplying precision hydraulic pumps, proportional valves, and European hot press cushion pads to India&apos;s foremost laminate, MDF, plywood, and composite panel manufacturing facilities.
         </p>
       </div>
@@ -55,7 +58,7 @@ export const ClientMarquee: React.FC = () => {
                   height={60}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
+                  className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-transform duration-300"
                   onError={(e) => {
                     // Fallback to text label if image fails
                     e.currentTarget.style.display = 'none';
@@ -87,7 +90,7 @@ export const ClientMarquee: React.FC = () => {
                   height={60}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 drop-shadow-[0_1px_2px_rgba(0,0,0,0.04)]"
+                  className="w-full h-full max-h-14 sm:max-h-16 max-w-[92%] object-contain opacity-95 group-hover:opacity-100 group-hover:scale-105 transition-transform duration-300"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
                     const fallback = e.currentTarget.nextElementSibling as HTMLElement;

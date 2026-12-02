@@ -18,9 +18,9 @@ export const Button: React.FC<ButtonProps> = ({
   const baseStyles = 'inline-flex items-center justify-center font-semibold transition-all duration-200 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed rounded-xl cursor-pointer select-none tracking-tight';
 
   const variantStyles = {
-    primary: 'bg-[#EF7D01] hover:bg-[#D66D00] text-white shadow-sm hover:shadow-md hover:shadow-orange-500/20 border border-transparent active:scale-[0.98]',
+    primary: 'bg-[#B84400] hover:bg-[#9A3412] text-white shadow-sm hover:shadow-md hover:shadow-orange-500/20 border border-transparent active:scale-[0.98]',
     secondary: 'bg-[#0A0F1D] hover:bg-[#1E293B] text-white shadow-sm hover:shadow border border-transparent active:scale-[0.98]',
-    outline: 'bg-white hover:bg-orange-50/60 text-[#EF7D01] border border-[#EF7D01]/40 hover:border-[#EF7D01] shadow-xs active:scale-[0.98]',
+    outline: 'bg-white hover:bg-orange-50/60 text-[#B84400] border border-[#B84400]/50 hover:border-[#B84400] shadow-xs active:scale-[0.98]',
     'outline-light': 'bg-white/10 hover:bg-white/20 text-white border border-white/30 hover:border-white shadow-xs backdrop-blur-xs active:scale-[0.98]',
     danger: 'bg-rose-600 hover:bg-rose-700 text-white shadow-sm active:scale-[0.98]',
     ghost: 'bg-transparent hover:bg-slate-100 text-slate-700 hover:text-slate-950 active:scale-[0.98]',

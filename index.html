@@ -36,37 +36,41 @@
     <meta name="theme-color" content="#0A0F1D" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
-    <!-- Performance & Async Font Loading (Zero render-blocking or LCP competition) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-    </noscript>
+    <!-- Self-hosted Latin variable font preload (eliminates external font cascade) -->
+    <link rel="preload" as="font" href="/fonts/plus-jakarta-sans-latin.woff2" type="font/woff2" crossorigin>
     
     <!-- Hero LCP Image Preload -->
     <link rel="preload" as="image" href="/images/products/rexroth-a10vso.webp" type="image/webp" fetchpriority="high">
 
-    <!-- Google tag (gtag.js) - Non-blocking Telemetry -->
+    <!-- Google tag (gtag.js) - Deferred past initial load/TTI window -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-DZFKHY4XZG', { 'transport_type': 'beacon' });
-      function loadGtag() {
-        if (!document.getElementById('gtag-script')) {
-          var s = document.createElement('script');
-          s.id = 'gtag-script';
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DZFKHY4XZG';
-          document.head.appendChild(s);
+      (function () {
+        var loaded = false;
+        function loadGtag() {
+          if (loaded) return;
+          loaded = true;
+          ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
+            window.removeEventListener(ev, loadGtag, { capture: true });
+          });
+          if (!document.getElementById('gtag-script')) {
+            var s = document.createElement('script');
+            s.id = 'gtag-script';
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-DZFKHY4XZG';
+            document.head.appendChild(s);
+          }
         }
-      }
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(loadGtag, { timeout: 2500 });
-      } else {
-        window.addEventListener('load', loadGtag);
-      }
+        ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
+          window.addEventListener(ev, loadGtag, { once: true, passive: true, capture: true });
+        });
+        window.addEventListener('load', function () {
+          setTimeout(loadGtag, 8000);
+        }, { once: true });
+      })();
     </script>
   </head>
   <body class="bg-[#0A0F1D] text-slate-900 antialiased selection:bg-[#EF7D01]/20 selection:text-[#EF7D01]">

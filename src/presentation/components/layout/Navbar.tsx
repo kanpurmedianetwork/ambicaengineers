@@ -55,7 +55,7 @@ export const Navbar: React.FC = () => {
               width={206}
               height={44}
               decoding="async"
-              className="h-11 sm:h-12 w-auto object-contain brightness-115 drop-shadow-[0_2px_12px_rgba(239,125,1,0.25)]" 
+              className="h-11 sm:h-12 w-auto object-contain brightness-115" 
               onError={(e) => {
                 e.currentTarget.style.display = 'none';
               }}

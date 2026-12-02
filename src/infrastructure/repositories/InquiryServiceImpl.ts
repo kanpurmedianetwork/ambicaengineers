@@ -1,17 +1,13 @@
 import { IInquiryService, ContactInquiry, InquiryResult } from '../../domain/repositories/IInquiryService';
 import { RFQSubmission } from '../../domain/entities/RFQItem';
 import { companyData } from '../data/company.data';
-import { RFQSequenceService } from '../../domain/services/RFQSequenceService';
 
 export class InquiryServiceImpl implements IInquiryService {
   private whatsappNumber = companyData.contact.whatsappNumber;
 
   async submitRFQ(submission: RFQSubmission): Promise<InquiryResult> {
     try {
-      // 1. Commit and record sequential RFQ tracking number
-      RFQSequenceService.commitRFQNumber(submission.id);
-
-      // 2. Store in client-side session history for verification
+      // Store in client-side session history for verification
       if (typeof window !== 'undefined' && window.localStorage) {
         try {
           const key = 'ambica_rfq_submissions';
@@ -23,7 +19,7 @@ export class InquiryServiceImpl implements IInquiryService {
         }
       }
 
-      // 3. Generate direct WhatsApp dispatch link
+      // Generate direct WhatsApp dispatch link
       const whatsappUrl = this.generateWhatsAppLink(submission);
 
       return {
@@ -42,7 +38,7 @@ export class InquiryServiceImpl implements IInquiryService {
 
   async submitContactForm(inquiry: ContactInquiry): Promise<InquiryResult> {
     try {
-      const ref = `INQ-${RFQSequenceService.getLastFollowedNumber() + 1}`;
+      const ref = `INQ-${Date.now().toString(36).toUpperCase()}`;
       
       // Store in client-side session history
       if (typeof window !== 'undefined' && window.localStorage) {
@@ -92,7 +88,6 @@ export class InquiryServiceImpl implements IInquiryService {
   generateWhatsAppLink(submission: RFQSubmission): string {
     const header = `*NEW RFQ INQUIRY - AMBICA ENGINEERS*\n` +
       `━━━━━━━━━━━━━━━━━━━━━━━━━━━\n` +
-      `*Reference:* ${submission.id}\n` +
       `*Customer:* ${submission.customerName}\n` +
       `*Company:* ${submission.companyName || 'Not specified'}\n` +
       `*Phone:* ${submission.phone}\n` +

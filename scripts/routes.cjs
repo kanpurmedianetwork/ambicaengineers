@@ -250,8 +250,11 @@ productBlocks.slice(1).forEach((block) => {
 });
 
 // 4. Technical Blog Articles
+const featuredBlogsFile = path.join(__dirname, '../src/infrastructure/data/featuredBlogsMeta.ts');
 const blogsDataFile = path.join(__dirname, '../src/infrastructure/data/blogs.data.ts');
-const blogsContent = fs.readFileSync(blogsDataFile, 'utf8');
+const blogsContent =
+  (fs.existsSync(featuredBlogsFile) ? fs.readFileSync(featuredBlogsFile, 'utf8') + '\n' : '') +
+  fs.readFileSync(blogsDataFile, 'utf8');
 
 const blogBlocks = blogsContent.split(/id:\s*['"]blog-/);
 const blogRoutes = [];

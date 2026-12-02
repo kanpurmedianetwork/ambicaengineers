@@ -1,10 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { X, Trash2, Plus, Minus, Send, FileText, CheckCircle2, ShoppingBag, Hash, MessageSquare, ShieldCheck, Globe } from 'lucide-react';
+import { X, Trash2, Plus, Minus, Send, FileText, CheckCircle2, ShoppingBag, MessageSquare, ShieldCheck, Globe } from 'lucide-react';
 import { useRFQ } from '../../context/RFQContext';
 import { Button } from '../ui/Button';
 import { inquiryService } from '../../../infrastructure/repositories/InquiryServiceImpl';
 import { RFQSubmission } from '../../../domain/entities/RFQItem';
-import { RFQSequenceService } from '../../../domain/services/RFQSequenceService';
 import { COUNTRIES } from '../../../infrastructure/data/countries.data';
 
 export const RFQDrawer: React.FC = () => {
@@ -22,20 +21,15 @@ export const RFQDrawer: React.FC = () => {
   
   // Anti-bot safeguards: Honeypot & Time-gate
   const [botTrap, setBotTrap] = useState('');
-  const mountTimeRef = useRef<number>(Date.now());
+  const mountTimeRef = useRef<number>(0);
   const [validationError, setValidationError] = useState<string | null>(null);
 
   const [submitting, setSubmitting] = useState(false);
-  const [submissionSuccess, setSubmissionSuccess] = useState<string | null>(null);
+  const [submissionSuccess, setSubmissionSuccess] = useState(false);
   const [whatsAppUrl, setWhatsAppUrl] = useState<string | null>(null);
-
-  // Sequential RFQ tracking (strictly automated - no manual editing)
-  const [currentRfqId, setCurrentRfqId] = useState<string>('');
 
   useEffect(() => {
     if (isDrawerOpen) {
-      const nextId = RFQSequenceService.getNextRFQId();
-      setCurrentRfqId(nextId);
       mountTimeRef.current = Date.now();
       setValidationError(null);
     }
@@ -67,7 +61,7 @@ export const RFQDrawer: React.FC = () => {
     // 1. Anti-bot honeypot check
     if (botTrap.trim().length > 0) {
       console.warn('[Security Guard] Automated bot RFQ submission blocked.');
-      setSubmissionSuccess(currentRfqId || RFQSequenceService.getNextRFQId());
+      setSubmissionSuccess(true);
       return;
     }
 
@@ -75,7 +69,7 @@ export const RFQDrawer: React.FC = () => {
     const elapsedMs = Date.now() - mountTimeRef.current;
     if (elapsedMs < 1500) {
       console.warn('[Security Guard] Suspicious instant RFQ submission blocked.');
-      setSubmissionSuccess(currentRfqId || RFQSequenceService.getNextRFQId());
+      setSubmissionSuccess(true);
       return;
     }
 
@@ -98,10 +92,9 @@ export const RFQDrawer: React.FC = () => {
     }
 
     setSubmitting(true);
-    const finalId = currentRfqId || RFQSequenceService.getNextRFQId();
 
     const submission: RFQSubmission = {
-      id: finalId,
+      id: `rfq-${Date.now()}`,
       customerName: customerName.trim(),
       companyName: companyName.trim(),
       phone: phone.trim(),
@@ -125,8 +118,7 @@ export const RFQDrawer: React.FC = () => {
     setSubmitting(false);
 
     if (result.success) {
-      RFQSequenceService.commitRFQNumber(finalId);
-      setSubmissionSuccess(finalId);
+      setSubmissionSuccess(true);
       if (result.whatsappUrl) {
         setWhatsAppUrl(result.whatsappUrl);
         // Direct to WhatsApp popup
@@ -134,8 +126,6 @@ export const RFQDrawer: React.FC = () => {
           window.open(result.whatsappUrl, '_blank', 'noopener,noreferrer');
         }
       }
-      // Prepare next consecutive RFQ number
-      setCurrentRfqId(RFQSequenceService.getNextRFQId());
       clearRFQ();
     }
   };
@@ -165,6 +155,7 @@ export const RFQDrawer: React.FC = () => {
             </div>
             <button 
               onClick={closeDrawer}
+              aria-label="Close RFQ Drawer"
               className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
@@ -175,12 +166,9 @@ export const RFQDrawer: React.FC = () => {
           <div className="flex-1 overflow-y-auto p-6 space-y-6">
             {submissionSuccess ? (
               <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-6 text-center space-y-4">
-                <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
+                <CheckCircle2 className="w-12 h-12 text-emerald-700 mx-auto" />
                 <div className="space-y-1">
                   <h3 className="text-lg font-bold text-slate-900">RFQ Generated &amp; Routed to WhatsApp!</h3>
-                  <div className="text-xs text-slate-600">
-                    Sequential reference: <span className="font-mono text-[#EF7D01] font-bold text-sm">{submissionSuccess}</span>
-                  </div>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Your complete BOM breakdown has been packaged and opened directly in WhatsApp for immediate pricing by our application engineering team.
@@ -192,7 +180,7 @@ export const RFQDrawer: React.FC = () => {
                       href={whatsAppUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba59] text-white font-semibold text-xs px-5 py-3 rounded-xl shadow-md shadow-emerald-500/20 w-full justify-center transition-colors"
+                      className="inline-flex items-center gap-2 bg-[#166534] hover:bg-[#14532d] text-white font-semibold text-xs px-5 py-3 rounded-xl shadow-md shadow-emerald-500/20 w-full justify-center transition-colors"
                     >
                       <MessageSquare className="w-4 h-4" />
                       Forward BOM to Engineering Sales via WhatsApp
@@ -200,8 +188,8 @@ export const RFQDrawer: React.FC = () => {
                   </div>
                 )}
 
-                <div className="pt-2 text-[11px] text-slate-500 flex items-center justify-center gap-1.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+                <div className="pt-2 text-[11px] text-slate-600 flex items-center justify-center gap-1.5">
+                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
                   <span>DPDPA 2023 Aligned • Direct Engineering Communication</span>
                 </div>
 
@@ -209,7 +197,7 @@ export const RFQDrawer: React.FC = () => {
                   variant="outline"
                   size="sm"
                   onClick={() => {
-                    setSubmissionSuccess(null);
+                    setSubmissionSuccess(false);
                     setWhatsAppUrl(null);
                     setDpdpaConsent(false);
                     closeDrawer();
@@ -260,7 +248,8 @@ export const RFQDrawer: React.FC = () => {
                         </div>
                         <button
                           onClick={() => removeItem(item.product.id)}
-                          className="p-1 text-slate-400 hover:text-rose-600 rounded transition-colors cursor-pointer"
+                          aria-label={`Remove ${item.product.name}`}
+                          className="p-1 text-slate-600 hover:text-rose-600 rounded transition-colors cursor-pointer"
                           title="Remove component"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
@@ -271,7 +260,8 @@ export const RFQDrawer: React.FC = () => {
                         <div className="flex items-center border border-slate-200 bg-white rounded-lg p-0.5">
                           <button
                             onClick={() => updateQuantity(item.product.id, Math.max(1, item.quantity - 1))}
-                            className="p-1 hover:bg-slate-100 rounded text-slate-500 hover:text-slate-900 cursor-pointer"
+                            aria-label={`Decrease quantity for ${item.product.name}`}
+                            className="p-1 hover:bg-slate-100 rounded text-slate-600 hover:text-slate-900 cursor-pointer"
                           >
                             <Minus className="w-3 h-3" />
                           </button>
@@ -280,7 +270,8 @@ export const RFQDrawer: React.FC = () => {
                           </span>
                           <button
                             onClick={() => updateQuantity(item.product.id, item.quantity + 1)}
-                            className="p-1 hover:bg-slate-100 rounded text-slate-500 hover:text-slate-900 cursor-pointer"
+                            aria-label={`Increase quantity for ${item.product.name}`}
+                            className="p-1 hover:bg-slate-100 rounded text-slate-600 hover:text-slate-900 cursor-pointer"
                           >
                             <Plus className="w-3 h-3" />
                           </button>
@@ -291,35 +282,11 @@ export const RFQDrawer: React.FC = () => {
                           placeholder="Spec / Model note..."
                           value={item.notes || ''}
                           onChange={(e) => updateNotes(item.product.id, e.target.value)}
-                          className="text-xs bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#EF7D01] w-44"
+                          className="text-xs bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#B84400] w-44"
                         />
                       </div>
                     </div>
                   ))}
-                </div>
-
-                {/* Sequential RFQ Reference Banner (Strictly Automated Tracking) */}
-                <div className="bg-orange-50/80 border border-orange-200/90 rounded-2xl p-4">
-                  <div className="flex items-center justify-between">
-                    <div className="space-y-0.5">
-                      <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider font-semibold flex items-center gap-1">
-                        <Hash className="w-3 h-3 text-[#EF7D01]" />
-                        Sequential RFQ Reference
-                      </div>
-                      <div className="text-base font-extrabold font-mono text-[#EF7D01]">
-                        {currentRfqId || RFQSequenceService.getNextRFQId()}
-                      </div>
-                    </div>
-                    <div className="text-right">
-                      <span className="text-[10px] font-mono bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded font-bold uppercase tracking-wider inline-flex items-center gap-1">
-                        <MessageSquare className="w-3 h-3 text-emerald-700" />
-                        Direct WhatsApp
-                      </span>
-                      <div className="text-[10px] font-mono text-slate-500 mt-1">
-                        Auto-Assigned Sequence
-                      </div>
-                    </div>
-                  </div>
                 </div>
 
                 {/* Customer Details Form */}
@@ -475,9 +442,9 @@ export const RFQDrawer: React.FC = () => {
                       className="w-full justify-center"
                       icon={<Send className="w-4 h-4" />}
                     >
-                      {submitting ? 'Preparing WhatsApp Dispatch...' : `Submit RFQ via WhatsApp (${currentRfqId || RFQSequenceService.getNextRFQId()})`}
+                      {submitting ? 'Preparing WhatsApp Dispatch...' : 'Submit RFQ via WhatsApp'}
                     </Button>
-                    <div className="text-center text-[10px] text-slate-400 mt-1.5">
+                    <div className="text-center text-[10px] text-slate-600 mt-1.5">
                       Direct WhatsApp Transmission • Pan-India &amp; Global Export Inquiries
                     </div>
                   </div>

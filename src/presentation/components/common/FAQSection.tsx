@@ -56,7 +56,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
       <div className="bg-white border border-slate-200/90 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-sm space-y-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200/80 px-3 py-1 rounded-full text-xs font-semibold text-[#EF7D01]">
+          <div className="inline-flex items-center gap-2 bg-orange-50 border border-orange-200/80 px-3 py-1 rounded-full text-xs font-semibold text-[#B84400]">
             <HelpCircle className="w-3.5 h-3.5" />
             {badge}
           </div>
@@ -79,7 +79,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
                 key={index}
                 className={`border rounded-2xl transition-all duration-200 overflow-hidden ${
                   isOpen
-                    ? 'border-[#EF7D01]/50 bg-orange-50/20 shadow-xs'
+                    ? 'border-[#B84400]/50 bg-orange-50/20 shadow-xs'
                     : 'border-slate-200 bg-slate-50/50 hover:bg-slate-50'
                 }`}
               >
@@ -90,7 +90,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
                   aria-expanded={isOpen}
                 >
                   <span className="font-bold text-slate-900 text-sm sm:text-base leading-snug flex items-start gap-3">
-                    <span className="text-[#EF7D01] font-mono text-xs sm:text-sm pt-0.5 font-extrabold shrink-0">
+                    <span className="text-[#B84400] font-mono text-xs sm:text-sm pt-0.5 font-extrabold shrink-0">
                       Q{index + 1}.
                     </span>
                     <span>{faq.question}</span>
@@ -98,8 +98,8 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
                   <div
                     className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-transform duration-200 ${
                       isOpen
-                        ? 'bg-[#EF7D01] text-white rotate-180'
-                        : 'bg-white border border-slate-200 text-slate-500'
+                        ? 'bg-[#B84400] text-white rotate-180'
+                        : 'bg-white border border-slate-200 text-slate-600'
                     }`}
                   >
                     <ChevronDown className="w-4 h-4" />
@@ -108,7 +108,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
 
                 {isOpen && (
                   <div className="px-5 pb-5 sm:px-6 sm:pb-6 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100/80 animate-in fade-in duration-150">
-                    <div className="pl-7 border-l-2 border-[#EF7D01]/40 space-y-2">
+                    <div className="pl-7 border-l-2 border-[#B84400]/40 space-y-2">
                       <p>{faq.answer}</p>
                     </div>
                   </div>
@@ -122,12 +122,12 @@ export const FAQSection: React.FC<FAQSectionProps> = ({
         {showContactCTA && (
           <div className="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 bg-slate-50 p-6 rounded-2xl">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-[#EF7D01] shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-orange-100 flex items-center justify-center text-[#9A3412] shrink-0">
                 <MessageSquareQuote className="w-5 h-5" />
               </div>
               <div>
                 <h3 className="text-sm font-bold text-slate-900">Have a specific fluid power inquiry?</h3>
-                <p className="text-xs text-slate-500">Our engineering consultation desk answers technical questions within 2 hours.</p>
+                <p className="text-xs text-slate-600">Our engineering consultation desk answers technical questions within 2 hours.</p>
               </div>
             </div>
             <Link to="/contact" className="shrink-0">

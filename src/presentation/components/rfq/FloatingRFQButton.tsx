@@ -8,7 +8,7 @@ export const FloatingRFQButton: React.FC = () => {
   return (
     <button
       onClick={openDrawer}
-      className="fixed bottom-6 right-6 z-40 bg-[#EF7D01] hover:bg-[#D66D00] text-white font-bold px-5 py-3.5 rounded-full shadow-xl shadow-orange-500/30 flex items-center gap-2.5 transition-all duration-300 hover:scale-105 cursor-pointer border border-white/20"
+      className="fixed bottom-6 right-6 z-40 bg-[#B84400] hover:bg-[#9A3412] text-white font-bold px-5 py-3.5 rounded-full shadow-xl shadow-orange-500/30 flex items-center gap-2.5 transition-all duration-300 hover:scale-105 cursor-pointer border border-white/20"
       aria-label="Open RFQ BOM Schedule"
     >
       <div className="relative">

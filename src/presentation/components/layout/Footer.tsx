@@ -5,7 +5,10 @@ import { companyData } from '../../../infrastructure/data/company.data';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#0A0F1D] border-t border-white/[0.08] text-slate-400 text-sm">
+    <footer
+      className="bg-[#0A0F1D] border-t border-white/[0.08] text-slate-400 text-sm"
+      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 560px' }}
+    >
       {/* Top Banner: Quality Guarantee */}
       <div className="border-b border-white/[0.06] bg-black/25 py-6 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
@@ -45,7 +48,7 @@ export const Footer: React.FC = () => {
                 height={40}
                 loading="lazy"
                 decoding="async"
-                className="h-10 w-auto object-contain brightness-115 drop-shadow-[0_2px_10px_rgba(239,125,1,0.2)]" 
+                className="h-10 w-auto object-contain brightness-115" 
                 onError={(e) => { e.currentTarget.style.display = 'none'; }}
               />
             </div>
@@ -200,7 +203,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <div className="mt-12 pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
           <div className="text-center sm:text-left">
             © {new Date().getFullYear()} <span className="whitespace-nowrap font-medium text-slate-300">Ambica Engineers &amp; Lubricants Ltd</span>. All rights reserved. Legacy Since 1982.
           </div>

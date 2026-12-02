@@ -18,7 +18,7 @@ export const Badge: React.FC<BadgeProps> = ({
   className = '',
 }) => {
   const variantStyles = {
-    amber: 'bg-orange-50 text-[#EF7D01] border-orange-200/90 font-semibold',
+    amber: 'bg-orange-50 text-[#B84400] border-orange-200/90 font-semibold',
     blue: 'bg-sky-50 text-sky-700 border-sky-200/90 font-semibold',
     cyan: 'bg-cyan-50 text-cyan-700 border-cyan-200/90 font-semibold',
     green: 'bg-emerald-50 text-emerald-700 border-emerald-200/90 font-semibold',
@@ -27,7 +27,7 @@ export const Badge: React.FC<BadgeProps> = ({
   };
 
   const dotColors = {
-    amber: 'bg-[#EF7D01]',
+    amber: 'bg-[#B84400]',
     blue: 'bg-sky-600',
     cyan: 'bg-cyan-600',
     green: 'bg-emerald-600',
